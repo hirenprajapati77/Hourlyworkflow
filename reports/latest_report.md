@@ -1,63 +1,67 @@
-# NSE F&O Gainers/Losers - 2026-11-27 2304 IST
+# NSE F&O Gainers/Losers - 2026-11-30 2036 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 SOLARINDS (+6.58%)
-- #2 ANGELONE (+5.03%)
-- #3 DATAPATTNS (+4.39%)
-- #4 BDL (+4.13%)
-- #5 MAZDOCK (+4.02%)
-- #6 COFORGE (+3.55%)
-- #7 HINDZINC (+3.49%)
-- #8 GLENMARK (+3.46%)
-- #9 HAL (+3.35%)
-- #10 DIXON (+3.30%)
+- #1 BOSCHLTD (+7.99%)
+- #2 ENRIN (+7.42%)
+- #3 GODFRYPHLP (+7.40%)
+- #4 SYRMA (+7.25%)
+- #5 MOTHERSON (+7.08%)
+- #6 APLAPOLLO (+6.25%)
+- #7 ATHERENERG (+6.06%)
+- #8 ICICIBANK (+5.75%)
+- #9 PAYTM (+5.56%)
+- #10 PRESTIGE (+5.30%)
+
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 HYUNDAI (-4.67%)
-- #2 SHRIRAMFIN (-3.99%)
-- #3 SBICARD (-3.46%)
-- #4 BAJAJ-AUTO (-3.36%)
-- #5 HAVELLS (-3.27%)
-- #6 ADANIENSOL (-3.26%)
-- #7 ZYDUSLIFE (-3.12%)
-- #8 GODREJPROP (-3.06%)
-- #9 ASHOKLEY (-3.03%)
-- #10 HCLTECH (-3.03%)
+- #1 NAM-INDIA (-5.43%)
+- #2 KARURVYSYA (-5.28%)
+- #3 MANAPPURAM (-4.81%)
+- #4 HDFCAMC (-4.20%)
+- #5 ADANIGREEN (-3.98%)
+- #6 TATACONSUM (-3.71%)
+- #7 POLICYBZR (-3.08%)
+- #8 HAVELLS (-2.83%)
+- #9 MUTHOOTFIN (-2.82%)
+- #10 GLENMARK (-1.97%)
+
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Defense: SOLARINDS, BDL, HAL
-- Other/Unmapped: DATAPATTNS, MAZDOCK, KALYANKJIL
-- Metal: HINDZINC, NATIONALUM, VEDL
-- NBFC/Finance: ANGELONE, MANAPPURAM
-- IT: COFORGE
-- Pharma: GLENMARK
-- Consumer Durables: DIXON
-- Capital Goods: KEI
+- Other/Unmapped: ENRIN, SYRMA, APLAPOLLO, ATHERENERG, ICICILIFE
+- Auto Ancillary: BOSCHLTD, MOTHERSON
+- Realty: PRESTIGE, OBEROIRLTY
+- FMCG: GODFRYPHLP
+- Banking: ICICIBANK
+- Fintech/Tech: PAYTM
+- Pharma: DIVISLAB
+- Tech/Internet: ETERNAL
+- Exchanges/Finance: MCX
 
 **Loser-side sector concentration (top 15):**
-- IT: HCLTECH, MPHASIS, INFY
-- Auto: HYUNDAI, BAJAJ-AUTO
-- NBFC/Finance: SHRIRAMFIN, SBICARD
-- Other/Unmapped: ZYDUSLIFE, ASHOKLEY
-- Realty: GODREJPROP, PHOENIXLTD
-- Consumer Durables: HAVELLS
-- Adani Group: ADANIENSOL
-- FMCG: GODREJCP
-- Auto Ancillary: UNOMINDA
+- NBFC/Finance: NAM-INDIA, MANAPPURAM, HDFCAMC, MUTHOOTFIN
+- Other/Unmapped: KARURVYSYA, UJJIVANSFB, SAGILITY, PATANJALI
+- Consumer Durables: HAVELLS, VOLTAS
+- Adani Group: ADANIGREEN
+- FMCG: TATACONSUM
+- Fintech/Insurance: POLICYBZR
+- Pharma: GLENMARK
+- Power: ADANIPOWER
 
 ## 🟢 Strongest Bullish Theme
-**Defense** leads gainers with 3 names in the top 15: SOLARINDS, BDL, HAL
+**Auto Ancillary** leads gainers with 2 names in the top 15: BOSCHLTD, MOTHERSON
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 3 names in the top 15: HCLTECH, MPHASIS, INFY
+**NBFC/Finance** leads losers with 4 names in the top 15: NAM-INDIA, MANAPPURAM, HDFCAMC, MUTHOOTFIN
 
 ## 📊 Final Market Conclusion
-Session theme: Defense sector rotation on the buy side; pressure building in IT.
+Session theme: Auto Ancillary sector rotation on the buy side; pressure building in NBFC/Finance.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

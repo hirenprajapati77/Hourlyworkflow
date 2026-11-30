@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-11-30 2036 IST
+# NSE F&O Gainers/Losers - 2026-11-30 2126 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 PAYTM (+5.56%)
 - #10 PRESTIGE (+5.30%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** BOSCHLTD, ENRIN, GODFRYPHLP, SYRMA, MOTHERSON
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 MUTHOOTFIN (-2.82%)
 - #10 GLENMARK (-1.97%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** NAM-INDIA, KARURVYSYA, MANAPPURAM, HDFCAMC, ADANIGREEN
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -62,6 +62,6 @@
 **NBFC/Finance** leads losers with 4 names in the top 15: NAM-INDIA, MANAPPURAM, HDFCAMC, MUTHOOTFIN
 
 ## 📊 Final Market Conclusion
-Session theme: Auto Ancillary sector rotation on the buy side; pressure building in NBFC/Finance.
+Session theme: sustained strength in BOSCHLTD, ENRIN, GODFRYPHLP; Auto Ancillary sector rotation on the buy side; pressure building in NBFC/Finance.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

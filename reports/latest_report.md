@@ -1,92 +1,88 @@
-# NSE F&O Gainers/Losers - 2026-12-02 1019 IST
+# NSE F&O Gainers/Losers - 2026-12-02 1204 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 APARINDS (+3.36%)
-- #2 PGEL (+2.48%)
-- #3 FORCEMOT (+1.83%)
-- #4 TVSMOTOR (+1.67%)
-- #5 ADANIPORTS (+1.65%)
-- #6 ASHOKLEY (+1.53%)
-- #7 KEI (+1.45%)
-- #8 ADANIGREEN (+1.05%)
-- #9 APLAPOLLO (+0.91%)
-- #10 DIVISLAB (+0.76%)
+- #1 FORCEMOT (+5.12%)
+- #2 ADANIPORTS (+1.76%)
+- #3 APLAPOLLO (+1.69%)
+- #4 CUB (+1.39%)
+- #5 ASHOKLEY (+1.01%)
+- #6 DIVISLAB (+0.99%)
+- #7 TRENT (+0.89%)
+- #8 TVSMOTOR (+0.78%)
+- #9 KEI (+0.60%)
+- #10 PGEL (+0.57%)
 
-**New entrants this session:** PGEL, TVSMOTOR, ADANIPORTS, ASHOKLEY, KEI, ADANIGREEN, APLAPOLLO, DIVISLAB, HINDALCO, ABB, HYUNDAI, LODHA, HAVELLS, PHOENIXLTD, MARUTI, TRENT, BAJAJ-AUTO, ADANIENSOL
+**New entrants this session:** CUB, SAIL, MAXHEALTH
 
 **Sharp rank climbs:**
-- FORCEMOT: rank 20 → 3 (+17)
+- TRENT: rank 18 → 7 (+11)
+- BAJAJ-AUTO: rank 19 → 12 (+7)
+- APLAPOLLO: rank 9 → 3 (+6)
 
-**Consistent top-5 leaders across all snapshots:** APARINDS
+**Fading gainers (dropping ranks):**
+- PGEL: rank 2 → 10 (-8)
+- ADANIGREEN: rank 8 → 15 (-7)
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 PAYTM (-4.11%)
-- #2 GODFRYPHLP (-4.01%)
-- #3 TCS (-2.93%)
-- #4 BPCL (-2.73%)
-- #5 NHPC (-2.61%)
-- #6 HINDPETRO (-2.58%)
-- #7 SAGILITY (-2.41%)
-- #8 AUBANK (-2.36%)
-- #9 TIINDIA (-2.32%)
-- #10 GODREJCP (-2.13%)
+- #1 PAYTM (-4.93%)
+- #2 GODFRYPHLP (-4.21%)
+- #3 TCS (-4.19%)
+- #4 LTM (-3.58%)
+- #5 POWERINDIA (-3.57%)
+- #6 BPCL (-3.37%)
+- #7 GVT&D (-3.32%)
+- #8 INDIGO (-3.26%)
+- #9 VMM (-3.23%)
+- #10 NHPC (-3.15%)
 
-**New weak entrants this session:** PAYTM, TCS, NHPC, HINDPETRO, SAGILITY, TIINDIA, GODREJCP, ASIANPAINT, TITAN, FORTIS, INDUSINDBK, DMART, BRITANNIA, CHOLAFIN, INDIGO, HDFCAMC
+**New weak entrants this session:** LTM, POWERINDIA, GVT&D, VEDL, RVNL, COROMANDEL, NAM-INDIA, NAUKRI, HCLTECH
 
 **Sharp downside acceleration (worsening rank):**
-- BPCL: rank 15 → 4
-- GODFRYPHLP: rank 12 → 2
-- SHREECEM: rank 18 → 13
+- INDIGO: rank 19 → 8
+
+**Recovering losers (climbing out of bottom ranks):**
+- SAGILITY: rank 7 → 15
+- HINDPETRO: rank 6 → 12
+- FORTIS: rank 14 → 20
+- NHPC: rank 5 → 10
 
 ## 🚀 Direct High Rank Entries
-- PGEL: entered directly at rank #2 (Gainer, +2.48%) - no earlier presence
-- TVSMOTOR: entered directly at rank #4 (Gainer, +1.67%) - no earlier presence
-- ADANIPORTS: entered directly at rank #5 (Gainer, +1.65%) - no earlier presence
-- ASHOKLEY: entered directly at rank #6 (Gainer, +1.53%) - no earlier presence
-- KEI: entered directly at rank #7 (Gainer, +1.45%) - no earlier presence
-- ADANIGREEN: entered directly at rank #8 (Gainer, +1.05%) - no earlier presence
-- APLAPOLLO: entered directly at rank #9 (Gainer, +0.91%) - no earlier presence
-- DIVISLAB: entered directly at rank #10 (Gainer, +0.76%) - no earlier presence
-- PAYTM: entered directly at rank #1 (Loser, -4.11%) - no earlier presence
-- TCS: entered directly at rank #3 (Loser, -2.93%) - no earlier presence
-- NHPC: entered directly at rank #5 (Loser, -2.61%) - no earlier presence
-- HINDPETRO: entered directly at rank #6 (Loser, -2.58%) - no earlier presence
-- SAGILITY: entered directly at rank #7 (Loser, -2.41%) - no earlier presence
-- TIINDIA: entered directly at rank #9 (Loser, -2.32%) - no earlier presence
-- GODREJCP: entered directly at rank #10 (Loser, -2.13%) - no earlier presence
+- CUB: entered directly at rank #4 (Gainer, +1.39%) - no earlier presence
+- LTM: entered directly at rank #4 (Loser, -3.58%) - no earlier presence
+- POWERINDIA: entered directly at rank #5 (Loser, -3.57%) - no earlier presence
+- GVT&D: entered directly at rank #7 (Loser, -3.32%) - no earlier presence
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: APARINDS, PGEL, ASHOKLEY, APLAPOLLO
-- Auto: FORCEMOT, TVSMOTOR, HYUNDAI
+- Other/Unmapped: APLAPOLLO, CUB, ASHOKLEY, PGEL
+- Auto: FORCEMOT, TVSMOTOR, BAJAJ-AUTO
 - Adani Group: ADANIPORTS, ADANIGREEN
-- Capital Goods: KEI, ABB
+- Metal: HINDALCO, SAIL
 - Pharma: DIVISLAB
-- Metal: HINDALCO
-- Realty: LODHA
-- Consumer Durables: HAVELLS
+- Retail: TRENT
+- Capital Goods: KEI
+- Defense: HAL
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: NHPC, SAGILITY, FORTIS
-- FMCG: GODFRYPHLP, GODREJCP
+- Other/Unmapped: NHPC, RVNL, SAGILITY
+- FMCG: GODFRYPHLP, VMM
+- IT: TCS, LTM
+- Capital Goods: POWERINDIA, GVT&D
 - Energy: BPCL, HINDPETRO
-- Banking: AUBANK, INDUSINDBK
 - Fintech/Tech: PAYTM
-- IT: TCS
+- Aviation: INDIGO
+- Metal: VEDL
 - Auto Ancillary: TIINDIA
-- Paints/Chemicals: ASIANPAINT
-- Consumer Durables: TITAN
-- Cement: SHREECEM
 
 ## 🟢 Strongest Bullish Theme
-**Auto** leads gainers with 3 names in the top 15: FORCEMOT, TVSMOTOR, HYUNDAI
+**Auto** leads gainers with 3 names in the top 15: FORCEMOT, TVSMOTOR, BAJAJ-AUTO
 
 ## 🔴 Weakest Bearish Theme
-**FMCG** leads losers with 2 names in the top 15: GODFRYPHLP, GODREJCP
+**FMCG** leads losers with 2 names in the top 15: GODFRYPHLP, VMM
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in APARINDS; fresh momentum bursts in PGEL, TVSMOTOR, ADANIPORTS; Auto sector rotation on the buy side; pressure building in FMCG.
+Session theme: fresh momentum bursts in CUB; Auto sector rotation on the buy side; pressure building in FMCG.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

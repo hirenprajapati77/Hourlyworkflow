@@ -1,80 +1,67 @@
-# NSE F&O Gainers/Losers - 2026-12-02 1301 IST
+# NSE F&O Gainers/Losers - 2026-12-03 0905 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 FORCEMOT (+5.32%)
-- #2 TRENT (+2.89%)
-- #3 ADANIPORTS (+2.60%)
-- #4 APARINDS (+2.22%)
-- #5 CUB (+2.02%)
-- #6 DIVISLAB (+2.02%)
-- #7 APLAPOLLO (+2.00%)
-- #8 ASHOKLEY (+1.84%)
-- #9 ADANIENSOL (+1.31%)
-- #10 TVSMOTOR (+1.24%)
+- #1 FORCEMOT (+5.21%)
+- #2 TRENT (+3.76%)
+- #3 APARINDS (+3.02%)
+- #4 CUB (+2.91%)
+- #5 NAVINFLUOR (+2.84%)
+- #6 DIVISLAB (+2.60%)
+- #7 ASHOKLEY (+2.48%)
+- #8 LAURUSLABS (+2.07%)
+- #9 APLAPOLLO (+2.05%)
+- #10 ADANIPORTS (+1.95%)
 
-**New entrants this session:** NYKAA
-
-**Sharp rank climbs:**
-- ADANIENSOL: rank 18 → 9 (+9)
-- LAURUSLABS: rank 20 → 13 (+7)
-- APARINDS: rank 10 → 4 (+6)
-- EICHERMOT: rank 19 → 14 (+5)
-
-**Fading gainers (dropping ranks):**
-- HAVELLS: rank 13 → 20 (-7)
-- APLAPOLLO: rank 2 → 7 (-5)
-- BAJAJ-AUTO: rank 11 → 16 (-5)
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 GODFRYPHLP (-4.18%)
-- #2 PAYTM (-4.17%)
-- #3 TCS (-3.97%)
-- #4 BPCL (-3.57%)
-- #5 NAUKRI (-3.48%)
-- #6 LTM (-3.27%)
-- #7 NHPC (-3.20%)
-- #8 INDIGO (-3.20%)
-- #9 RVNL (-3.13%)
-- #10 HCLTECH (-3.03%)
+- #1 GODFRYPHLP (-4.70%)
+- #2 VMM (-4.27%)
+- #3 TCS (-3.92%)
+- #4 BPCL (-3.85%)
+- #5 PAYTM (-3.80%)
+- #6 NAM-INDIA (-3.32%)
+- #7 HINDPETRO (-3.23%)
+- #8 INDIGO (-3.08%)
+- #9 SAGILITY (-3.01%)
+- #10 LTM (-3.00%)
 
-**New weak entrants this session:** MPHASIS
-
-**Sharp downside acceleration (worsening rank):**
-- POWERINDIA: rank 20 → 14
-- NAUKRI: rank 10 → 5
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: APARINDS, CUB, APLAPOLLO, ASHOKLEY, LAURUSLABS
-- Auto: FORCEMOT, TVSMOTOR, EICHERMOT
-- Adani Group: ADANIPORTS, ADANIENSOL, ADANIGREEN
+- Other/Unmapped: APARINDS, CUB, NAVINFLUOR, ASHOKLEY, LAURUSLABS, APLAPOLLO, UJJIVANSFB
+- Auto: FORCEMOT, TVSMOTOR
+- Adani Group: ADANIPORTS, ADANIENSOL
 - Retail: TRENT
 - Pharma: DIVISLAB
-- Defense: HAL
-- Tech/Retail: NYKAA
+- Capital Goods: ABB
+- Healthcare: MAXHEALTH
 
 **Loser-side sector concentration (top 15):**
-- IT: TCS, LTM, HCLTECH, MPHASIS
-- Other/Unmapped: NHPC, RVNL, SAGILITY
-- FMCG: GODFRYPHLP, VMM
+- FMCG: GODFRYPHLP, VMM, BRITANNIA
+- IT: TCS, LTM
 - Energy: BPCL, HINDPETRO
+- Other/Unmapped: SAGILITY, RVNL
 - Fintech/Tech: PAYTM
-- Tech/Internet: NAUKRI
+- NBFC/Finance: NAM-INDIA
 - Aviation: INDIGO
-- Capital Goods: POWERINDIA
+- Chemicals: PIIND
+- Logistics: CONCOR
+- Banking: INDUSINDBK
 
 ## 🟢 Strongest Bullish Theme
-**Auto** leads gainers with 3 names in the top 15: FORCEMOT, TVSMOTOR, EICHERMOT
+**Auto** leads gainers with 2 names in the top 15: FORCEMOT, TVSMOTOR
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 4 names in the top 15: TCS, LTM, HCLTECH, MPHASIS
+**FMCG** leads losers with 3 names in the top 15: GODFRYPHLP, VMM, BRITANNIA
 
 ## 📊 Final Market Conclusion
-Session theme: Auto sector rotation on the buy side; pressure building in IT.
+Session theme: Auto sector rotation on the buy side; pressure building in FMCG.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

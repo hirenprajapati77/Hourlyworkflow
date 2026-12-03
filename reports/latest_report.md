@@ -1,86 +1,87 @@
-# NSE F&O Gainers/Losers - 2026-12-03 1012 IST
+# NSE F&O Gainers/Losers - 2026-12-03 1205 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 KAYNES (+5.11%)
-- #2 IDEA (+4.47%)
-- #3 ENRIN (+3.82%)
-- #4 VOLTAS (+3.52%)
-- #5 MANAPPURAM (+3.38%)
-- #6 UNOMINDA (+3.20%)
-- #7 MCX (+3.13%)
-- #8 FORTIS (+3.10%)
-- #9 BLUESTARCO (+2.92%)
-- #10 MAXHEALTH (+2.91%)
+- #1 FORTIS (+5.15%)
+- #2 KAYNES (+4.21%)
+- #3 UNOMINDA (+4.12%)
+- #4 ENRIN (+3.58%)
+- #5 MCX (+3.52%)
+- #6 APARINDS (+3.42%)
+- #7 MAXHEALTH (+3.42%)
+- #8 IDEA (+2.23%)
+- #9 BSE (+1.91%)
+- #10 MOTILALOFS (+1.88%)
 
-**New entrants this session:** MCX, MAZDOCK, MOTILALOFS, BEL, SYRMA, NAM-INDIA
+**New entrants this session:** BSE, CGPOWER, AUROPHARMA, SONACOMS, APOLLOHOSP, TATACONSUM
 
 **Sharp rank climbs:**
-- FORTIS: rank 15 → 8 (+7)
-- ENRIN: rank 9 → 3 (+6)
-- MAXHEALTH: rank 16 → 10 (+6)
+- FORTIS: rank 8 → 1 (+7)
+- APARINDS: rank 11 → 6 (+5)
+- MOTILALOFS: rank 15 → 10 (+5)
+- BEL: rank 17 → 12 (+5)
 
 **Fading gainers (dropping ranks):**
-- CUMMINSIND: rank 10 → 19 (-9)
-- MUTHOOTFIN: rank 6 → 13 (-7)
-- BLUESTARCO: rank 3 → 9 (-6)
+- VOLTAS: rank 4 → 20 (-16)
+- MANAPPURAM: rank 5 → 14 (-9)
+- IDEA: rank 2 → 8 (-6)
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 CROMPTON (-5.73%)
-- #2 CUB (-3.38%)
-- #3 KALYANKJIL (-3.33%)
-- #4 UJJIVANSFB (-2.76%)
-- #5 POLICYBZR (-2.71%)
-- #6 ICICILIFE (-2.35%)
-- #7 GODREJCP (-2.26%)
-- #8 ULTRACEMCO (-2.15%)
-- #9 SHREECEM (-2.12%)
-- #10 LICHSGFIN (-2.08%)
+- #1 CROMPTON (-6.78%)
+- #2 CUB (-5.86%)
+- #3 SWIGGY (-4.69%)
+- #4 UJJIVANSFB (-3.86%)
+- #5 KARURVYSYA (-3.27%)
+- #6 POLICYBZR (-3.18%)
+- #7 KALYANKJIL (-3.16%)
+- #8 ICICILIFE (-3.15%)
+- #9 FEDERALBNK (-3.05%)
+- #10 AUBANK (-2.87%)
 
-**New weak entrants this session:** KALYANKJIL, SHREECEM, HDFCLIFE, SWIGGY, TRENT, AMBUJACEM
+**New weak entrants this session:** KARURVYSYA, FEDERALBNK, PHOENIXLTD
 
 **Sharp downside acceleration (worsening rank):**
-- LICHSGFIN: rank 19 → 10
+- SWIGGY: rank 15 → 3
+- PNB: rank 19 → 11
 
 **Recovering losers (climbing out of bottom ranks):**
-- ADANIPOWER: rank 9 → 18
-- BANKINDIA: rank 11 → 17
+- LICHSGFIN: rank 10 → 20
+- ULTRACEMCO: rank 8 → 16
+- OBEROIRLTY: rank 13 → 18
 
 ## 🚀 Direct High Rank Entries
-- MCX: entered directly at rank #7 (Gainer, +3.13%) - no earlier presence
-- KALYANKJIL: entered directly at rank #3 (Loser, -3.33%) - no earlier presence
-- SHREECEM: entered directly at rank #9 (Loser, -2.12%) - no earlier presence
+- BSE: entered directly at rank #9 (Gainer, +1.91%) - no earlier presence
+- KARURVYSYA: entered directly at rank #5 (Loser, -3.27%) - no earlier presence
+- FEDERALBNK: entered directly at rank #9 (Loser, -3.05%) - no earlier presence
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: ENRIN, FORTIS, BLUESTARCO, APARINDS, MAZDOCK
-- NBFC/Finance: MANAPPURAM, MUTHOOTFIN, MOTILALOFS
+- Other/Unmapped: FORTIS, ENRIN, APARINDS, MAZDOCK
+- Capital Goods: KAYNES, CGPOWER
 - Auto Ancillary: UNOMINDA, BHARATFORG
-- Capital Goods: KAYNES
-- Telecom: IDEA
-- Consumer Durables: VOLTAS
-- Exchanges/Finance: MCX
+- Exchanges/Finance: MCX, BSE
+- NBFC/Finance: MOTILALOFS, MANAPPURAM
 - Healthcare: MAXHEALTH
+- Telecom: IDEA
+- Defense: BEL
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: CUB, KALYANKJIL, UJJIVANSFB, ICICILIFE, INDHOTEL
-- Cement: ULTRACEMCO, SHREECEM
-- NBFC/Finance: LICHSGFIN, PNBHOUSING
+- Other/Unmapped: CUB, UJJIVANSFB, KARURVYSYA, KALYANKJIL, ICICILIFE, INDHOTEL, BANKINDIA
+- Banking: FEDERALBNK, AUBANK, PNB
 - Consumer Durables: CROMPTON
-- Fintech/Insurance: POLICYBZR
-- FMCG: GODREJCP
-- Realty: OBEROIRLTY
-- Insurance: HDFCLIFE
 - Tech/Internet: SWIGGY
+- Fintech/Insurance: POLICYBZR
+- NBFC/Finance: PNBHOUSING
+- Realty: PHOENIXLTD
 
 ## 🟢 Strongest Bullish Theme
-**NBFC/Finance** leads gainers with 3 names in the top 15: MANAPPURAM, MUTHOOTFIN, MOTILALOFS
+**Capital Goods** leads gainers with 2 names in the top 15: KAYNES, CGPOWER
 
 ## 🔴 Weakest Bearish Theme
-**Cement** leads losers with 2 names in the top 15: ULTRACEMCO, SHREECEM
+**Banking** leads losers with 3 names in the top 15: FEDERALBNK, AUBANK, PNB
 
 ## 📊 Final Market Conclusion
-Session theme: fresh momentum bursts in MCX; NBFC/Finance sector rotation on the buy side; pressure building in Cement.
+Session theme: fresh momentum bursts in BSE; Capital Goods sector rotation on the buy side; pressure building in Banking.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

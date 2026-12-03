@@ -1,87 +1,76 @@
-# NSE F&O Gainers/Losers - 2026-12-03 1205 IST
+# NSE F&O Gainers/Losers - 2026-12-03 1446 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 FORTIS (+5.15%)
-- #2 KAYNES (+4.21%)
-- #3 UNOMINDA (+4.12%)
-- #4 ENRIN (+3.58%)
-- #5 MCX (+3.52%)
-- #6 APARINDS (+3.42%)
-- #7 MAXHEALTH (+3.42%)
-- #8 IDEA (+2.23%)
-- #9 BSE (+1.91%)
-- #10 MOTILALOFS (+1.88%)
+- #1 KAYNES (+7.90%)
+- #2 FORTIS (+7.77%)
+- #3 MAXHEALTH (+4.91%)
+- #4 APARINDS (+3.96%)
+- #5 BIOCON (+3.79%)
+- #6 MCX (+3.32%)
+- #7 UNOMINDA (+3.28%)
+- #8 ENRIN (+2.93%)
+- #9 DRREDDY (+2.57%)
+- #10 AUROPHARMA (+2.47%)
 
-**New entrants this session:** BSE, CGPOWER, AUROPHARMA, SONACOMS, APOLLOHOSP, TATACONSUM
+**New entrants this session:** DRREDDY, CIPLA, ANGELONE, PIIND
 
 **Sharp rank climbs:**
-- FORTIS: rank 8 → 1 (+7)
-- APARINDS: rank 11 → 6 (+5)
-- MOTILALOFS: rank 15 → 10 (+5)
-- BEL: rank 17 → 12 (+5)
+- AUROPHARMA: rank 16 → 10 (+6)
 
 **Fading gainers (dropping ranks):**
-- VOLTAS: rank 4 → 20 (-16)
-- MANAPPURAM: rank 5 → 14 (-9)
-- IDEA: rank 2 → 8 (-6)
+- BSE: rank 9 → 16 (-7)
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 CROMPTON (-6.78%)
-- #2 CUB (-5.86%)
-- #3 SWIGGY (-4.69%)
-- #4 UJJIVANSFB (-3.86%)
-- #5 KARURVYSYA (-3.27%)
-- #6 POLICYBZR (-3.18%)
-- #7 KALYANKJIL (-3.16%)
-- #8 ICICILIFE (-3.15%)
-- #9 FEDERALBNK (-3.05%)
-- #10 AUBANK (-2.87%)
+- #1 CROMPTON (-7.87%)
+- #2 KARURVYSYA (-6.52%)
+- #3 SWIGGY (-6.02%)
+- #4 CUB (-5.15%)
+- #5 UJJIVANSFB (-4.44%)
+- #6 FEDERALBNK (-3.78%)
+- #7 PNBHOUSING (-3.36%)
+- #8 SBICARD (-3.15%)
+- #9 KALYANKJIL (-3.04%)
+- #10 PNB (-2.95%)
 
-**New weak entrants this session:** KARURVYSYA, FEDERALBNK, PHOENIXLTD
+**New weak entrants this session:** SBICARD, MPHASIS, CANBK, TATAELXSI, UNIONBANK, SAIL, BANDHANBNK
 
 **Sharp downside acceleration (worsening rank):**
-- SWIGGY: rank 15 → 3
-- PNB: rank 19 → 11
+- PNBHOUSING: rank 12 → 7
 
 **Recovering losers (climbing out of bottom ranks):**
-- LICHSGFIN: rank 10 → 20
-- ULTRACEMCO: rank 8 → 16
-- OBEROIRLTY: rank 13 → 18
+- ICICILIFE: rank 8 → 13
 
 ## 🚀 Direct High Rank Entries
-- BSE: entered directly at rank #9 (Gainer, +1.91%) - no earlier presence
-- KARURVYSYA: entered directly at rank #5 (Loser, -3.27%) - no earlier presence
-- FEDERALBNK: entered directly at rank #9 (Loser, -3.05%) - no earlier presence
+- DRREDDY: entered directly at rank #9 (Gainer, +2.57%) - no earlier presence
+- SBICARD: entered directly at rank #8 (Loser, -3.15%) - no earlier presence
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: FORTIS, ENRIN, APARINDS, MAZDOCK
-- Capital Goods: KAYNES, CGPOWER
-- Auto Ancillary: UNOMINDA, BHARATFORG
-- Exchanges/Finance: MCX, BSE
-- NBFC/Finance: MOTILALOFS, MANAPPURAM
-- Healthcare: MAXHEALTH
+- Other/Unmapped: FORTIS, APARINDS, ENRIN, MAZDOCK
+- Pharma: BIOCON, DRREDDY, AUROPHARMA, CIPLA
+- Healthcare: MAXHEALTH, APOLLOHOSP
+- Auto Ancillary: UNOMINDA, SONACOMS
+- Capital Goods: KAYNES
+- Exchanges/Finance: MCX
 - Telecom: IDEA
-- Defense: BEL
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: CUB, UJJIVANSFB, KARURVYSYA, KALYANKJIL, ICICILIFE, INDHOTEL, BANKINDIA
-- Banking: FEDERALBNK, AUBANK, PNB
+- Other/Unmapped: KARURVYSYA, CUB, UJJIVANSFB, KALYANKJIL, INDHOTEL, BANKINDIA, ICICILIFE
+- Banking: FEDERALBNK, PNB, IDFCFIRSTB
+- NBFC/Finance: PNBHOUSING, SBICARD
 - Consumer Durables: CROMPTON
 - Tech/Internet: SWIGGY
-- Fintech/Insurance: POLICYBZR
-- NBFC/Finance: PNBHOUSING
-- Realty: PHOENIXLTD
+- IT: MPHASIS
 
 ## 🟢 Strongest Bullish Theme
-**Capital Goods** leads gainers with 2 names in the top 15: KAYNES, CGPOWER
+**Pharma** leads gainers with 4 names in the top 15: BIOCON, DRREDDY, AUROPHARMA, CIPLA
 
 ## 🔴 Weakest Bearish Theme
-**Banking** leads losers with 3 names in the top 15: FEDERALBNK, AUBANK, PNB
+**Banking** leads losers with 3 names in the top 15: FEDERALBNK, PNB, IDFCFIRSTB
 
 ## 📊 Final Market Conclusion
-Session theme: fresh momentum bursts in BSE; Capital Goods sector rotation on the buy side; pressure building in Banking.
+Session theme: fresh momentum bursts in DRREDDY; Pharma sector rotation on the buy side; pressure building in Banking.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-04 1959 IST
+# NSE F&O Gainers/Losers - 2026-12-04 2142 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 KFINTECH (+2.73%)
 - #10 MFSL (+2.63%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** RBLBANK, BANKINDIA, BANKBARODA, HCLTECH, PETRONET
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 OIL (-2.74%)
 - #10 NYKAA (-2.73%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** KAYNES, CUB, DIXON, ULTRACEMCO, GVT&D
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -62,6 +62,6 @@
 **Capital Goods** leads losers with 3 names in the top 15: KAYNES, GVT&D, SIEMENS
 
 ## 📊 Final Market Conclusion
-Session theme: Banking sector rotation on the buy side; pressure building in Capital Goods.
+Session theme: sustained strength in RBLBANK, BANKINDIA, BANKBARODA; Banking sector rotation on the buy side; pressure building in Capital Goods.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

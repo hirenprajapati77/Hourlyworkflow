@@ -1,78 +1,67 @@
-# NSE F&O Gainers/Losers - 2026-12-03 1630 IST
+# NSE F&O Gainers/Losers - 2026-12-04 1959 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 KAYNES (+8.65%)
-- #2 FORTIS (+8.28%)
-- #3 MAXHEALTH (+5.92%)
-- #4 APARINDS (+4.60%)
-- #5 BIOCON (+3.71%)
-- #6 UNOMINDA (+3.62%)
-- #7 MCX (+3.56%)
-- #8 SONACOMS (+3.18%)
-- #9 ANGELONE (+3.12%)
-- #10 APOLLOHOSP (+3.03%)
+- #1 RBLBANK (+4.85%)
+- #2 BANKINDIA (+4.73%)
+- #3 BANKBARODA (+4.39%)
+- #4 HCLTECH (+4.37%)
+- #5 PETRONET (+3.37%)
+- #6 GLENMARK (+2.85%)
+- #7 PNBHOUSING (+2.81%)
+- #8 COFORGE (+2.76%)
+- #9 KFINTECH (+2.73%)
+- #10 MFSL (+2.63%)
 
-**Sharp rank climbs:**
-- ANGELONE: rank 18 → 9 (+9)
-- SONACOMS: rank 13 → 8 (+5)
-- APOLLOHOSP: rank 15 → 10 (+5)
-
-**Fading gainers (dropping ranks):**
-- IDEA: rank 11 → 17 (-6)
-- CIPLA: rank 12 → 18 (-6)
-- MAZDOCK: rank 14 → 20 (-6)
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 CROMPTON (-8.61%)
-- #2 KARURVYSYA (-5.87%)
-- #3 SWIGGY (-5.83%)
-- #4 CUB (-4.77%)
-- #5 UJJIVANSFB (-4.49%)
-- #6 KALYANKJIL (-2.95%)
-- #7 SBICARD (-2.81%)
-- #8 APLAPOLLO (-2.78%)
-- #9 PNB (-2.76%)
-- #10 PNBHOUSING (-2.50%)
+- #1 KAYNES (-6.56%)
+- #2 CUB (-5.72%)
+- #3 DIXON (-3.14%)
+- #4 ULTRACEMCO (-2.90%)
+- #5 GVT&D (-2.89%)
+- #6 ASTRAL (-2.85%)
+- #7 BAJFINANCE (-2.80%)
+- #8 SHREECEM (-2.78%)
+- #9 OIL (-2.74%)
+- #10 NYKAA (-2.73%)
 
-**New weak entrants this session:** APLAPOLLO, GRASIM
-
-**Sharp downside acceleration (worsening rank):**
-- BANDHANBNK: rank 20 → 13
-
-**Recovering losers (climbing out of bottom ranks):**
-- FEDERALBNK: rank 6 → 18
-- ICICILIFE: rank 13 → 20
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- APLAPOLLO: entered directly at rank #8 (Loser, -2.78%) - no earlier presence
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: FORTIS, APARINDS, ENRIN
-- Pharma: BIOCON, DRREDDY, AUROPHARMA
-- Healthcare: MAXHEALTH, APOLLOHOSP
-- Auto Ancillary: UNOMINDA, SONACOMS
-- Exchanges/Finance: MCX, BSE
-- NBFC/Finance: ANGELONE, MOTILALOFS
-- Capital Goods: KAYNES
+- Banking: RBLBANK, BANKBARODA, AXISBANK, KOTAKBANK, CANBK
+- Other/Unmapped: BANKINDIA, MFSL, SAGILITY
+- IT: HCLTECH, COFORGE, WIPRO
+- Energy: PETRONET
+- Pharma: GLENMARK
+- NBFC/Finance: PNBHOUSING
+- Fintech/Tech: KFINTECH
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: KARURVYSYA, CUB, UJJIVANSFB, KALYANKJIL, APLAPOLLO, GRASIM, TATAELXSI
-- Banking: PNB, IDFCFIRSTB, BANDHANBNK
-- NBFC/Finance: SBICARD, PNBHOUSING
-- Consumer Durables: CROMPTON
-- Tech/Internet: SWIGGY
-- Realty: OBEROIRLTY
+- Capital Goods: KAYNES, GVT&D, SIEMENS
+- Other/Unmapped: CUB, JSWENERGY, SUPREMEIND
+- Cement: ULTRACEMCO, SHREECEM
+- Consumer Durables: DIXON
+- Building Materials: ASTRAL
+- NBFC/Finance: BAJFINANCE
+- Energy: OIL
+- Tech/Retail: NYKAA
+- Banking: BANDHANBNK
+- Retail: TRENT
 
 ## 🟢 Strongest Bullish Theme
-**Pharma** leads gainers with 3 names in the top 15: BIOCON, DRREDDY, AUROPHARMA
+**Banking** leads gainers with 5 names in the top 15: RBLBANK, BANKBARODA, AXISBANK, KOTAKBANK, CANBK
 
 ## 🔴 Weakest Bearish Theme
-**Banking** leads losers with 3 names in the top 15: PNB, IDFCFIRSTB, BANDHANBNK
+**Capital Goods** leads losers with 3 names in the top 15: KAYNES, GVT&D, SIEMENS
 
 ## 📊 Final Market Conclusion
-Session theme: Pharma sector rotation on the buy side; pressure building in Banking.
+Session theme: Banking sector rotation on the buy side; pressure building in Capital Goods.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

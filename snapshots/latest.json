@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-07T20:27:10.130638+05:30",
-  "label": "2026-12-07_2027",
+  "captured_at_ist": "2026-12-07T21:26:08.745000+05:30",
+  "label": "2026-12-07_2126",
   "gainers": [
     {
       "symbol": "KPITTECH",
@@ -560,21 +560,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "INOXWIND",
-      "series": "EQ",
-      "ltp": 51.21,
-      "pct_change": -1.33,
-      "prev_close": 51.9,
-      "volume": "107.40 L",
-      "value": "55.52 Cr",
-      "open_price": 51.9,
-      "high_price": 52.59,
-      "low_price": 50.8,
-      "rank": 18,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "ADANIENSOL",
       "series": "EQ",
       "ltp": 1335,
@@ -585,9 +570,24 @@
       "open_price": 1353,
       "high_price": 1364.8,
       "low_price": 1328.2,
+      "rank": 18,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "INOXWIND",
+      "series": "EQ",
+      "ltp": 51.21,
+      "pct_change": -1.33,
+      "prev_close": 51.9,
+      "volume": "107.40 L",
+      "value": "55.52 Cr",
+      "open_price": 51.9,
+      "high_price": 52.59,
+      "low_price": 50.8,
       "rank": 19,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "GLENMARK",

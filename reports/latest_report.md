@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-07 2027 IST
+# NSE F&O Gainers/Losers - 2026-12-07 2126 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 LTM (+4.92%)
 - #10 MPHASIS (+4.73%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** KPITTECH, TATAELXSI, KARURVYSYA, LAURUSLABS, COFORGE
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 GODREJPROP (-1.90%)
 - #10 DMART (-1.89%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** LODHA, PRESTIGE, POWERINDIA, IDFCFIRSTB, GVT&D
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -56,6 +56,6 @@
 **Realty** leads losers with 5 names in the top 15: LODHA, PRESTIGE, PHOENIXLTD, GODREJPROP, DLF
 
 ## 📊 Final Market Conclusion
-Session theme: IT sector rotation on the buy side; pressure building in Realty.
+Session theme: sustained strength in KPITTECH, TATAELXSI, KARURVYSYA; IT sector rotation on the buy side; pressure building in Realty.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

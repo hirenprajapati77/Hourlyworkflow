@@ -1,67 +1,61 @@
-# NSE F&O Gainers/Losers - 2026-12-04 2343 IST
+# NSE F&O Gainers/Losers - 2026-12-07 2027 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 RBLBANK (+4.85%)
-- #2 BANKINDIA (+4.73%)
-- #3 BANKBARODA (+4.39%)
-- #4 HCLTECH (+4.37%)
-- #5 PETRONET (+3.37%)
-- #6 GLENMARK (+2.85%)
-- #7 PNBHOUSING (+2.81%)
-- #8 COFORGE (+2.76%)
-- #9 KFINTECH (+2.73%)
-- #10 MFSL (+2.63%)
+- #1 KPITTECH (+7.14%)
+- #2 TATAELXSI (+6.85%)
+- #3 KARURVYSYA (+6.26%)
+- #4 LAURUSLABS (+6.17%)
+- #5 COFORGE (+6.13%)
+- #6 DIXON (+5.41%)
+- #7 TECHM (+5.38%)
+- #8 HCLTECH (+5.09%)
+- #9 LTM (+4.92%)
+- #10 MPHASIS (+4.73%)
 
-**Consistent top-5 leaders across all snapshots:** RBLBANK, BANKINDIA, BANKBARODA, HCLTECH, PETRONET
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 KAYNES (-6.56%)
-- #2 CUB (-5.72%)
-- #3 DIXON (-3.14%)
-- #4 ULTRACEMCO (-2.90%)
-- #5 GVT&D (-2.89%)
-- #6 ASTRAL (-2.85%)
-- #7 BAJFINANCE (-2.80%)
-- #8 SHREECEM (-2.78%)
-- #9 OIL (-2.74%)
-- #10 NYKAA (-2.73%)
+- #1 LODHA (-3.52%)
+- #2 PRESTIGE (-3.16%)
+- #3 POWERINDIA (-3.13%)
+- #4 IDFCFIRSTB (-2.91%)
+- #5 GVT&D (-2.88%)
+- #6 PETRONET (-2.35%)
+- #7 PHOENIXLTD (-2.35%)
+- #8 ENRIN (-2.23%)
+- #9 GODREJPROP (-1.90%)
+- #10 DMART (-1.89%)
 
-**Consistent bottom-5 laggards across all snapshots:** KAYNES, CUB, DIXON, ULTRACEMCO, GVT&D
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Banking: RBLBANK, BANKBARODA, AXISBANK, KOTAKBANK, CANBK
-- Other/Unmapped: BANKINDIA, MFSL, SAGILITY
-- IT: HCLTECH, COFORGE, WIPRO
-- Energy: PETRONET
-- Pharma: GLENMARK
-- NBFC/Finance: PNBHOUSING
-- Fintech/Tech: KFINTECH
+- IT: COFORGE, TECHM, HCLTECH, LTM, MPHASIS, TCS, INFY
+- Other/Unmapped: KPITTECH, TATAELXSI, KARURVYSYA, LAURUSLABS, SAGILITY, BANKINDIA
+- Consumer Durables: DIXON
+- Auto Ancillary: BOSCHLTD
 
 **Loser-side sector concentration (top 15):**
-- Capital Goods: KAYNES, GVT&D, SIEMENS
-- Other/Unmapped: CUB, JSWENERGY, SUPREMEIND
-- Cement: ULTRACEMCO, SHREECEM
-- Consumer Durables: DIXON
-- Building Materials: ASTRAL
-- NBFC/Finance: BAJFINANCE
-- Energy: OIL
-- Tech/Retail: NYKAA
-- Banking: BANDHANBNK
-- Retail: TRENT
+- Realty: LODHA, PRESTIGE, PHOENIXLTD, GODREJPROP, DLF
+- Other/Unmapped: ENRIN, APLAPOLLO, MFSL
+- Capital Goods: POWERINDIA, GVT&D
+- Banking: IDFCFIRSTB, KOTAKBANK
+- Energy: PETRONET
+- Retail: DMART
+- NBFC/Finance: ABCAPITAL
 
 ## 🟢 Strongest Bullish Theme
-**Banking** leads gainers with 5 names in the top 15: RBLBANK, BANKBARODA, AXISBANK, KOTAKBANK, CANBK
+**IT** leads gainers with 7 names in the top 15: COFORGE, TECHM, HCLTECH, LTM, MPHASIS, TCS, INFY
 
 ## 🔴 Weakest Bearish Theme
-**Capital Goods** leads losers with 3 names in the top 15: KAYNES, GVT&D, SIEMENS
+**Realty** leads losers with 5 names in the top 15: LODHA, PRESTIGE, PHOENIXLTD, GODREJPROP, DLF
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in RBLBANK, BANKINDIA, BANKBARODA; Banking sector rotation on the buy side; pressure building in Capital Goods.
+Session theme: IT sector rotation on the buy side; pressure building in Realty.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

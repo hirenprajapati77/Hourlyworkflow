@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-09T23:15:34.411709+05:30",
-  "label": "2026-12-09_2315",
+  "captured_at_ist": "2026-12-09T23:42:05.471529+05:30",
+  "label": "2026-12-09_2342",
   "gainers": [
     {
       "symbol": "NAUKRI",
@@ -14,7 +14,7 @@
       "high_price": 1306.4,
       "low_price": 1209.4,
       "rank": 1,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -29,7 +29,7 @@
       "high_price": 4182.2,
       "low_price": 3936,
       "rank": 2,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -44,7 +44,7 @@
       "high_price": 405.65,
       "low_price": 381.5,
       "rank": 3,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -59,7 +59,7 @@
       "high_price": 599,
       "low_price": 553.05,
       "rank": 4,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -74,7 +74,7 @@
       "high_price": 106.57,
       "low_price": 100.29,
       "rank": 5,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -89,7 +89,7 @@
       "high_price": 1290.9,
       "low_price": 1220.6,
       "rank": 6,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -104,7 +104,7 @@
       "high_price": 192.17,
       "low_price": 169,
       "rank": 7,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -119,7 +119,7 @@
       "high_price": 978,
       "low_price": 937.55,
       "rank": 8,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -134,8 +134,8 @@
       "high_price": 1604.8,
       "low_price": 1540.2,
       "rank": 9,
-      "rank_change_str": "\u25b2 +9",
-      "rank_change": 9
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "YESBANK",
@@ -149,7 +149,7 @@
       "high_price": 18.6,
       "low_price": 17.67,
       "rank": 10,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -164,7 +164,7 @@
       "high_price": 184,
       "low_price": 176.31,
       "rank": 11,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -179,7 +179,7 @@
       "high_price": 1632,
       "low_price": 1586.9,
       "rank": 12,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -194,7 +194,7 @@
       "high_price": 382.9,
       "low_price": 370.4,
       "rank": 13,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -209,7 +209,7 @@
       "high_price": 171.5,
       "low_price": 163.56,
       "rank": 14,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -224,7 +224,7 @@
       "high_price": 1285,
       "low_price": 1237.6,
       "rank": 15,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -239,7 +239,7 @@
       "high_price": 2544.2,
       "low_price": 2444.8,
       "rank": 16,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -254,7 +254,7 @@
       "high_price": 1028.8,
       "low_price": 981.25,
       "rank": 17,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -269,7 +269,7 @@
       "high_price": 3649.9,
       "low_price": 3457,
       "rank": 18,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -284,7 +284,7 @@
       "high_price": 1246.7,
       "low_price": 1187.5,
       "rank": 19,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -299,7 +299,7 @@
       "high_price": 3062.7,
       "low_price": 2940.3,
       "rank": 20,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     }
   ],
@@ -316,7 +316,7 @@
       "high_price": 13747,
       "low_price": 12801,
       "rank": 1,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -331,7 +331,7 @@
       "high_price": 4922.9,
       "low_price": 4550.7,
       "rank": 2,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -346,7 +346,7 @@
       "high_price": 1349.2,
       "low_price": 1286.3,
       "rank": 3,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -361,7 +361,7 @@
       "high_price": 1985,
       "low_price": 1885.3,
       "rank": 4,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -376,7 +376,7 @@
       "high_price": 581.25,
       "low_price": 556.35,
       "rank": 5,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -391,7 +391,7 @@
       "high_price": 444.4,
       "low_price": 431.1,
       "rank": 6,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -406,7 +406,7 @@
       "high_price": 1654,
       "low_price": 1585.3,
       "rank": 7,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -421,7 +421,7 @@
       "high_price": 7518,
       "low_price": 7290,
       "rank": 8,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -436,7 +436,7 @@
       "high_price": 2456.4,
       "low_price": 2380,
       "rank": 9,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -451,7 +451,7 @@
       "high_price": 5565,
       "low_price": 5402,
       "rank": 10,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -466,7 +466,7 @@
       "high_price": 1735.8,
       "low_price": 1695,
       "rank": 11,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -481,7 +481,7 @@
       "high_price": 569.7,
       "low_price": 540.3,
       "rank": 12,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -511,7 +511,7 @@
       "high_price": 54.25,
       "low_price": 52.52,
       "rank": 14,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -526,7 +526,7 @@
       "high_price": 31885,
       "low_price": 30890,
       "rank": 15,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -541,8 +541,8 @@
       "high_price": 2577.5,
       "low_price": 2506.6,
       "rank": 16,
-      "rank_change_str": "\u25bc -7",
-      "rank_change": -7
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "TIINDIA",
@@ -556,7 +556,7 @@
       "high_price": 2278.6,
       "low_price": 2212.2,
       "rank": 17,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -571,7 +571,7 @@
       "high_price": 1212.6,
       "low_price": 1180.3,
       "rank": 18,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -586,7 +586,7 @@
       "high_price": 4748.5,
       "low_price": 4624.4,
       "rank": 19,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -601,7 +601,7 @@
       "high_price": 1482.9,
       "low_price": 1440,
       "rank": 20,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     }
   ]

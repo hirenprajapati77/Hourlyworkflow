@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-09 2342 IST
+# NSE F&O Gainers/Losers - 2026-12-10 0545 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,6 +13,8 @@
 - #9 HCLTECH (+3.19%)
 - #10 YESBANK (+3.16%)
 
+**Consistent top-5 leaders across all snapshots:** NAUKRI, TATAELXSI, ETERNAL, KPITTECH, MAHABANK
+
 ## 📉 Losers Analysis
 **Current Top 10:**
 - #1 DIXON (-5.64%)
@@ -25,6 +27,8 @@
 - #8 ABB (-2.91%)
 - #9 WAAREEENER (-2.62%)
 - #10 HEROMOTOCO (-2.51%)
+
+**Consistent bottom-5 laggards across all snapshots:** DIXON, DATAPATTNS, ADANIENSOL, BHARATFORG, PGEL
 
 ## 🚀 Direct High Rank Entries
 - None this session - all current top ranks were already present in earlier snapshots.
@@ -58,6 +62,6 @@
 **Chemicals** leads losers with 2 names in the top 15: PIIND, UPL
 
 ## 📊 Final Market Conclusion
-Session theme: Tech/Internet sector rotation on the buy side; pressure building in Chemicals.
+Session theme: sustained strength in NAUKRI, TATAELXSI, ETERNAL; Tech/Internet sector rotation on the buy side; pressure building in Chemicals.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-09T23:42:05.471529+05:30",
-  "label": "2026-12-09_2342",
+  "captured_at_ist": "2026-12-10T05:45:44.132211+05:30",
+  "label": "2026-12-10_0545",
   "gainers": [
     {
       "symbol": "NAUKRI",
@@ -485,21 +485,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "LICHSGFIN",
-      "series": "EQ",
-      "ltp": 590.3,
-      "pct_change": -2.23,
-      "prev_close": 603.75,
-      "volume": "36.23 L",
-      "value": "215.09 Cr",
-      "open_price": 608,
-      "high_price": 608.05,
-      "low_price": 587.4,
-      "rank": 13,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "UJJIVANSFB",
       "series": "EQ",
       "ltp": 52.73,
@@ -510,6 +495,21 @@
       "open_price": 54.02,
       "high_price": 54.25,
       "low_price": 52.52,
+      "rank": 13,
+      "rank_change_str": "- 0",
+      "rank_change": 0
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "series": "EQ",
+      "ltp": 590.3,
+      "pct_change": -2.23,
+      "prev_close": 603.75,
+      "volume": "36.23 L",
+      "value": "215.09 Cr",
+      "open_price": 608,
+      "high_price": 608.05,
+      "low_price": 587.4,
       "rank": 14,
       "rank_change_str": "- 0",
       "rank_change": 0

@@ -1,67 +1,70 @@
-# NSE F&O Gainers/Losers - 2026-12-10 0545 IST
+# NSE F&O Gainers/Losers - 2026-12-11 0558 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 NAUKRI (+6.78%)
-- #2 TATAELXSI (+6.44%)
-- #3 ETERNAL (+6.05%)
-- #4 KPITTECH (+5.80%)
-- #5 MAHABANK (+5.57%)
-- #6 MOTILALOFS (+4.46%)
-- #7 SWIGGY (+4.36%)
-- #8 INDUSINDBK (+4.32%)
-- #9 HCLTECH (+3.19%)
-- #10 YESBANK (+3.16%)
+- #1 SWIGGY (+5.75%)
+- #2 ADANIENSOL (+2.93%)
+- #3 PIDILITIND (+2.55%)
+- #4 COROMANDEL (+2.15%)
+- #5 ADANIPOWER (+2.05%)
+- #6 BEL (+1.85%)
+- #7 ABB (+1.76%)
+- #8 BIOCON (+1.74%)
+- #9 ZYDUSLIFE (+1.54%)
+- #10 GAIL (+1.45%)
 
-**Consistent top-5 leaders across all snapshots:** NAUKRI, TATAELXSI, ETERNAL, KPITTECH, MAHABANK
+**Consistent top-5 leaders across all snapshots:** SWIGGY, ADANIENSOL, PIDILITIND, COROMANDEL, ADANIPOWER
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 DIXON (-5.64%)
-- #2 DATAPATTNS (-4.20%)
-- #3 ADANIENSOL (-4.03%)
-- #4 BHARATFORG (-4.00%)
-- #5 PGEL (-3.68%)
-- #6 VBL (-3.11%)
-- #7 PIIND (-3.07%)
-- #8 ABB (-2.91%)
-- #9 WAAREEENER (-2.62%)
-- #10 HEROMOTOCO (-2.51%)
+- #1 SAGILITY (-4.90%)
+- #2 TATAELXSI (-3.49%)
+- #3 RELIANCE (-3.48%)
+- #4 APARINDS (-3.45%)
+- #5 JSWSTEEL (-3.21%)
+- #6 VMM (-3.11%)
+- #7 HCLTECH (-3.00%)
+- #8 CUB (-2.96%)
+- #9 NYKAA (-2.96%)
+- #10 MOTHERSON (-2.83%)
 
-**Consistent bottom-5 laggards across all snapshots:** DIXON, DATAPATTNS, ADANIENSOL, BHARATFORG, PGEL
+**Consistent bottom-5 laggards across all snapshots:** SAGILITY, TATAELXSI, RELIANCE, APARINDS, JSWSTEEL
 
 ## 🚀 Direct High Rank Entries
 - None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: TATAELXSI, KPITTECH, MAHABANK, YESBANK, BANKINDIA, APLAPOLLO
-- Tech/Internet: NAUKRI, ETERNAL, SWIGGY
-- NBFC/Finance: MOTILALOFS, 360ONE
-- Banking: INDUSINDBK
-- IT: HCLTECH
-- Tech/Retail: NYKAA
-- Auto Ancillary: MOTHERSON
+- Other/Unmapped: COROMANDEL, ZYDUSLIFE, ATHERENERG
+- Capital Goods: ABB, POWERINDIA
+- Tech/Internet: SWIGGY
+- Adani Group: ADANIENSOL
+- Chemicals: PIDILITIND
+- Power: ADANIPOWER
+- Defense: BEL
+- Pharma: BIOCON
+- Energy: GAIL
+- Banking: UNIONBANK
+- FMCG: RADICO
+- Auto: M&M
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: DATAPATTNS, PGEL, WAAREEENER, UJJIVANSFB
-- Chemicals: PIIND, UPL
-- Capital Goods: ABB, POWERINDIA
+- Other/Unmapped: SAGILITY, TATAELXSI, APARINDS, CUB, AMBER
+- Metal: JSWSTEEL, HINDZINC
+- FMCG: VMM, VBL
+- IT: HCLTECH, MPHASIS
+- Energy: RELIANCE
+- Tech/Retail: NYKAA
+- Auto Ancillary: MOTHERSON
 - Consumer Durables: DIXON
-- Adani Group: ADANIENSOL
-- Auto Ancillary: BHARATFORG
-- FMCG: VBL
-- Auto: HEROMOTOCO
-- Fintech/Tech: PAYTM
-- NBFC/Finance: LICHSGFIN
 
 ## 🟢 Strongest Bullish Theme
-**Tech/Internet** leads gainers with 3 names in the top 15: NAUKRI, ETERNAL, SWIGGY
+**Capital Goods** leads gainers with 2 names in the top 15: ABB, POWERINDIA
 
 ## 🔴 Weakest Bearish Theme
-**Chemicals** leads losers with 2 names in the top 15: PIIND, UPL
+**Metal** leads losers with 2 names in the top 15: JSWSTEEL, HINDZINC
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in NAUKRI, TATAELXSI, ETERNAL; Tech/Internet sector rotation on the buy side; pressure building in Chemicals.
+Session theme: sustained strength in SWIGGY, ADANIENSOL, PIDILITIND; Capital Goods sector rotation on the buy side; pressure building in Metal.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

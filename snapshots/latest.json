@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-11T08:17:44.978095+05:30",
-  "label": "2026-12-11_0817",
+  "captured_at_ist": "2026-12-11T08:30:06.973675+05:30",
+  "label": "2026-12-11_0830",
   "gainers": [
     {
       "symbol": "SWIGGY",
@@ -149,8 +149,8 @@
       "high_price": 202.15,
       "low_price": 198.89,
       "rank": 10,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "POWERINDIA",
@@ -164,8 +164,8 @@
       "high_price": 32425,
       "low_price": 31200,
       "rank": 11,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "ATHERENERG",

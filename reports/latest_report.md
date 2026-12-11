@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-11 0558 IST
+# NSE F&O Gainers/Losers - 2026-12-11 0750 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -11,7 +11,7 @@
 - #7 ABB (+1.76%)
 - #8 BIOCON (+1.74%)
 - #9 ZYDUSLIFE (+1.54%)
-- #10 GAIL (+1.45%)
+- #10 POWERINDIA (+1.45%)
 
 **Consistent top-5 leaders across all snapshots:** SWIGGY, ADANIENSOL, PIDILITIND, COROMANDEL, ADANIPOWER
 
@@ -24,8 +24,8 @@
 - #5 JSWSTEEL (-3.21%)
 - #6 VMM (-3.11%)
 - #7 HCLTECH (-3.00%)
-- #8 CUB (-2.96%)
-- #9 NYKAA (-2.96%)
+- #8 NYKAA (-2.96%)
+- #9 CUB (-2.96%)
 - #10 MOTHERSON (-2.83%)
 
 **Consistent bottom-5 laggards across all snapshots:** SAGILITY, TATAELXSI, RELIANCE, APARINDS, JSWSTEEL

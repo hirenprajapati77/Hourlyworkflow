@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-11T07:50:52.116643+05:30",
-  "label": "2026-12-11_0750",
+  "captured_at_ist": "2026-12-11T08:17:44.978095+05:30",
+  "label": "2026-12-11_0817",
   "gainers": [
     {
       "symbol": "SWIGGY",
@@ -138,21 +138,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "POWERINDIA",
-      "series": "EQ",
-      "ltp": 31550,
-      "pct_change": 1.45,
-      "prev_close": 31100,
-      "volume": "1.38 L",
-      "value": "440.89 Cr",
-      "open_price": 31570,
-      "high_price": 32425,
-      "low_price": 31200,
-      "rank": 10,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
-    },
-    {
       "symbol": "GAIL",
       "series": "EQ",
       "ltp": 201.38,
@@ -163,6 +148,21 @@
       "open_price": 199.5,
       "high_price": 202.15,
       "low_price": 198.89,
+      "rank": 10,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "POWERINDIA",
+      "series": "EQ",
+      "ltp": 31550,
+      "pct_change": 1.45,
+      "prev_close": 31100,
+      "volume": "1.38 L",
+      "value": "440.89 Cr",
+      "open_price": 31570,
+      "high_price": 32425,
+      "low_price": 31200,
       "rank": 11,
       "rank_change_str": "\u25bc -1",
       "rank_change": -1
@@ -421,8 +421,8 @@
       "high_price": 384.55,
       "low_price": 370.1,
       "rank": 8,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CUB",
@@ -436,8 +436,8 @@
       "high_price": 216.51,
       "low_price": 209.6,
       "rank": 9,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "MOTHERSON",

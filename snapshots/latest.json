@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-12T08:10:50.428544+05:30",
-  "label": "2026-12-12_0810",
+  "captured_at_ist": "2026-12-12T08:30:13.100302+05:30",
+  "label": "2026-12-12_0830",
   "gainers": [
     {
       "symbol": "SWIGGY",
@@ -406,8 +406,8 @@
       "high_price": 573.5,
       "low_price": 558.5,
       "rank": 7,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "KARURVYSYA",
@@ -421,8 +421,8 @@
       "high_price": 335.2,
       "low_price": 311.7,
       "rank": 8,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CDSL",

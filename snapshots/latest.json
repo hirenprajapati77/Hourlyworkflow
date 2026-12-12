@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-12T07:41:09.219636+05:30",
-  "label": "2026-12-12_0741",
+  "captured_at_ist": "2026-12-12T08:10:50.428544+05:30",
+  "label": "2026-12-12_0810",
   "gainers": [
     {
       "symbol": "SWIGGY",
@@ -395,21 +395,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "KARURVYSYA",
-      "series": "EQ",
-      "ltp": 325.75,
-      "pct_change": -3.09,
-      "prev_close": 336.15,
-      "volume": "169.02 L",
-      "value": "541.65 Cr",
-      "open_price": 334.95,
-      "high_price": 335.2,
-      "low_price": 311.7,
-      "rank": 7,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "KPITTECH",
       "series": "EQ",
       "ltp": 558.5,
@@ -420,9 +405,24 @@
       "open_price": 572,
       "high_price": 573.5,
       "low_price": 558.5,
+      "rank": 7,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "series": "EQ",
+      "ltp": 325.75,
+      "pct_change": -3.09,
+      "prev_close": 336.15,
+      "volume": "169.02 L",
+      "value": "541.65 Cr",
+      "open_price": 334.95,
+      "high_price": 335.2,
+      "low_price": 311.7,
       "rank": 8,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "CDSL",

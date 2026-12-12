@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-12 0741 IST
+# NSE F&O Gainers/Losers - 2026-12-12 0810 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -23,8 +23,8 @@
 - #4 APARINDS (-3.55%)
 - #5 POWERINDIA (-3.49%)
 - #6 DRREDDY (-3.47%)
-- #7 KARURVYSYA (-3.09%)
-- #8 KPITTECH (-3.09%)
+- #7 KPITTECH (-3.09%)
+- #8 KARURVYSYA (-3.09%)
 - #9 CDSL (-2.98%)
 - #10 KALYANKJIL (-2.98%)
 
@@ -47,7 +47,7 @@
 - Chemicals: PIDILITIND
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: PATANJALI, APARINDS, KARURVYSYA, KPITTECH, CDSL, KALYANKJIL, TATAELXSI
+- Other/Unmapped: PATANJALI, APARINDS, KPITTECH, KARURVYSYA, CDSL, KALYANKJIL, TATAELXSI
 - Capital Goods: GVT&D, POWERINDIA, CGPOWER
 - Chemicals: PIIND
 - Pharma: DRREDDY

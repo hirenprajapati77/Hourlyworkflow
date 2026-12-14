@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-15T02:07:33.355450+05:30",
-  "label": "2026-12-15_0207",
+  "captured_at_ist": "2026-12-15T02:52:07.838091+05:30",
+  "label": "2026-12-15_0252",
   "gainers": [
     {
       "symbol": "PATANJALI",
@@ -120,19 +120,6 @@
       "rank": 9
     },
     {
-      "symbol": "HDFCAMC",
-      "series": "EQ",
-      "ltp": 2758,
-      "pct_change": 2.81,
-      "prev_close": 2682.5,
-      "volume": "8.90 L",
-      "value": "243.34 Cr",
-      "open_price": 2695,
-      "high_price": 2762.7,
-      "low_price": 2684.2,
-      "rank": 10
-    },
-    {
       "symbol": "NAVINFLUOR",
       "series": "EQ",
       "ltp": 11726,
@@ -143,7 +130,7 @@
       "open_price": 11495,
       "high_price": 11744,
       "low_price": 11462,
-      "rank": 11
+      "rank": 10
     },
     {
       "symbol": "COROMANDEL",
@@ -156,6 +143,19 @@
       "open_price": 2005.7,
       "high_price": 2049.5,
       "low_price": 1963.8,
+      "rank": 11
+    },
+    {
+      "symbol": "HDFCAMC",
+      "series": "EQ",
+      "ltp": 2758,
+      "pct_change": 2.81,
+      "prev_close": 2682.5,
+      "volume": "8.90 L",
+      "value": "243.34 Cr",
+      "open_price": 2695,
+      "high_price": 2762.7,
+      "low_price": 2684.2,
       "rank": 12
     },
     {

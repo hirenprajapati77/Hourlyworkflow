@@ -1,88 +1,76 @@
-# NSE F&O Gainers/Losers - 2026-12-15 1141 IST
+# NSE F&O Gainers/Losers - 2026-12-15 1223 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 SWIGGY (+4.72%)
-- #2 MPHASIS (+4.33%)
-- #3 COROMANDEL (+2.79%)
-- #4 TVSMOTOR (+2.27%)
-- #5 TECHM (+2.15%)
-- #6 HEROMOTOCO (+1.86%)
-- #7 IDEA (+1.85%)
-- #8 TCS (+1.80%)
-- #9 PGEL (+1.75%)
-- #10 EICHERMOT (+1.72%)
+- #1 SWIGGY (+5.85%)
+- #2 MPHASIS (+4.02%)
+- #3 BHARATFORG (+2.55%)
+- #4 TVSMOTOR (+2.51%)
+- #5 TECHM (+2.34%)
+- #6 UNOMINDA (+2.13%)
+- #7 COROMANDEL (+2.07%)
+- #8 HINDPETRO (+1.96%)
+- #9 TCS (+1.88%)
+- #10 BAJAJ-AUTO (+1.81%)
 
-**New entrants this session:** SWIGGY, TVSMOTOR, HEROMOTOCO, TCS, EICHERMOT, BHARATFORG, INOXWIND, SUZLON, HINDPETRO, BAJAJ-AUTO
+**New entrants this session:** UNOMINDA, NAUKRI, HDFCLIFE
 
 **Sharp rank climbs:**
-- MPHASIS: rank 8 → 2 (+6)
+- BHARATFORG: rank 11 → 3 (+8)
+- HINDPETRO: rank 16 → 8 (+8)
+- BAJAJ-AUTO: rank 18 → 10 (+8)
 
 **Fading gainers (dropping ranks):**
-- UJJIVANSFB: rank 3 → 15 (-12)
-- JUBLFOOD: rank 7 → 19 (-12)
-- MOTHERSON: rank 2 → 12 (-10)
-- BANKINDIA: rank 14 → 20 (-6)
+- IDEA: rank 7 → 20 (-13)
+- EICHERMOT: rank 10 → 16 (-6)
+- INOXWIND: rank 13 → 19 (-6)
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 PATANJALI (-5.13%)
-- #2 GAIL (-4.89%)
-- #3 RADICO (-4.29%)
-- #4 VMM (-4.04%)
-- #5 MCX (-3.76%)
-- #6 KFINTECH (-3.21%)
-- #7 PETRONET (-3.12%)
-- #8 SYRMA (-2.70%)
-- #9 CAMS (-2.22%)
-- #10 PRESTIGE (-1.87%)
+- #1 GAIL (-5.60%)
+- #2 PATANJALI (-5.20%)
+- #3 VMM (-4.71%)
+- #4 RADICO (-4.29%)
+- #5 MCX (-3.34%)
+- #6 PETRONET (-3.09%)
+- #7 KFINTECH (-3.09%)
+- #8 SYRMA (-2.77%)
+- #9 CAMS (-2.28%)
+- #10 PRESTIGE (-2.17%)
 
-**New weak entrants this session:** RADICO, KFINTECH, SYRMA, CAMS, ACUTAAS, ANGELONE, BSE, IDFCFIRSTB, HDFCAMC, ICICIGI, FORTIS
-
-**Sharp downside acceleration (worsening rank):**
-- MCX: rank 15 → 5
-
-**Recovering losers (climbing out of bottom ranks):**
-- VEDL: rank 10 → 19
-- PETRONET: rank 2 → 7
+**New weak entrants this session:** INDUSINDBK, CUB
 
 ## 🚀 Direct High Rank Entries
-- SWIGGY: entered directly at rank #1 (Gainer, +4.72%) - no earlier presence
-- TVSMOTOR: entered directly at rank #4 (Gainer, +2.27%) - no earlier presence
-- HEROMOTOCO: entered directly at rank #6 (Gainer, +1.86%) - no earlier presence
-- TCS: entered directly at rank #8 (Gainer, +1.80%) - no earlier presence
-- EICHERMOT: entered directly at rank #10 (Gainer, +1.72%) - no earlier presence
-- RADICO: entered directly at rank #3 (Loser, -4.29%) - no earlier presence
-- KFINTECH: entered directly at rank #6 (Loser, -3.21%) - no earlier presence
-- SYRMA: entered directly at rank #8 (Loser, -2.70%) - no earlier presence
-- CAMS: entered directly at rank #9 (Loser, -2.22%) - no earlier presence
+- UNOMINDA: entered directly at rank #6 (Gainer, +2.13%) - no earlier presence
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: COROMANDEL, PGEL, INOXWIND, SUZLON, UJJIVANSFB
+- Auto Ancillary: BHARATFORG, UNOMINDA, MOTHERSON, SONACOMS
 - IT: MPHASIS, TECHM, TCS
-- Auto: TVSMOTOR, HEROMOTOCO, EICHERMOT
-- Auto Ancillary: BHARATFORG, MOTHERSON
+- Other/Unmapped: COROMANDEL, PGEL, MFSL
+- Auto: TVSMOTOR, BAJAJ-AUTO
 - Tech/Internet: SWIGGY
-- Telecom: IDEA
+- Energy: HINDPETRO
+- Insurance: SBILIFE
 
 **Loser-side sector concentration (top 15):**
 - Other/Unmapped: PATANJALI, SYRMA, CAMS, ACUTAAS
 - Energy: GAIL, PETRONET
-- FMCG: RADICO, VMM
-- Exchanges/Finance: MCX, BSE
-- Realty: PRESTIGE, OBEROIRLTY
+- FMCG: VMM, RADICO
+- NBFC/Finance: NAM-INDIA, HDFCAMC
+- Exchanges/Finance: MCX
 - Fintech/Tech: KFINTECH
-- NBFC/Finance: ANGELONE
-- Banking: IDFCFIRSTB
+- Realty: PRESTIGE
+- Banking: INDUSINDBK
+- Clean Energy: PREMIERENE
 
 ## 🟢 Strongest Bullish Theme
-**IT** leads gainers with 3 names in the top 15: MPHASIS, TECHM, TCS
+**Auto Ancillary** leads gainers with 4 names in the top 15: BHARATFORG, UNOMINDA, MOTHERSON, SONACOMS
 
 ## 🔴 Weakest Bearish Theme
 **Energy** leads losers with 2 names in the top 15: GAIL, PETRONET
 
 ## 📊 Final Market Conclusion
-Session theme: fresh momentum bursts in SWIGGY, TVSMOTOR, HEROMOTOCO; IT sector rotation on the buy side; pressure building in Energy.
+Session theme: fresh momentum bursts in UNOMINDA; Auto Ancillary sector rotation on the buy side; pressure building in Energy.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

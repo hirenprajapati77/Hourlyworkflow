@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-15T03:36:23.947567+05:30",
-  "label": "2026-12-15_0336",
+  "captured_at_ist": "2026-12-15T06:26:33.239932+05:30",
+  "label": "2026-12-15_0626",
   "gainers": [
     {
       "symbol": "PATANJALI",
@@ -13,7 +13,9 @@
       "open_price": 349,
       "high_price": 362.4,
       "low_price": 339,
-      "rank": 1
+      "rank": 1,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "ANGELONE",
@@ -26,7 +28,9 @@
       "open_price": 390,
       "high_price": 410.85,
       "low_price": 386.2,
-      "rank": 2
+      "rank": 2,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CAMS",
@@ -39,7 +43,9 @@
       "open_price": 730,
       "high_price": 783,
       "low_price": 730,
-      "rank": 3
+      "rank": 3,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "NAM-INDIA",
@@ -52,7 +58,9 @@
       "open_price": 1020,
       "high_price": 1063,
       "low_price": 1009.3,
-      "rank": 4
+      "rank": 4,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "LODHA",
@@ -65,7 +73,9 @@
       "open_price": 1208,
       "high_price": 1259.2,
       "low_price": 1201.1,
-      "rank": 5
+      "rank": 5,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "FORCEMOT",
@@ -78,7 +88,9 @@
       "open_price": 24840,
       "high_price": 25830,
       "low_price": 24720,
-      "rank": 6
+      "rank": 6,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "SUNPHARMA",
@@ -91,7 +103,9 @@
       "open_price": 1949,
       "high_price": 1995.8,
       "low_price": 1949,
-      "rank": 7
+      "rank": 7,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "GODREJPROP",
@@ -104,7 +118,9 @@
       "open_price": 1859.3,
       "high_price": 1928.4,
       "low_price": 1857.2,
-      "rank": 8
+      "rank": 8,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "KFINTECH",
@@ -117,20 +133,9 @@
       "open_price": 985.4,
       "high_price": 1028,
       "low_price": 985.4,
-      "rank": 9
-    },
-    {
-      "symbol": "NAVINFLUOR",
-      "series": "EQ",
-      "ltp": 11726,
-      "pct_change": 2.81,
-      "prev_close": 11406,
-      "volume": "1.89 L",
-      "value": "219.48 Cr",
-      "open_price": 11495,
-      "high_price": 11744,
-      "low_price": 11462,
-      "rank": 10
+      "rank": 9,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "COROMANDEL",
@@ -143,7 +148,24 @@
       "open_price": 2005.7,
       "high_price": 2049.5,
       "low_price": 1963.8,
-      "rank": 11
+      "rank": 10,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "series": "EQ",
+      "ltp": 11726,
+      "pct_change": 2.81,
+      "prev_close": 11406,
+      "volume": "1.89 L",
+      "value": "219.48 Cr",
+      "open_price": 11495,
+      "high_price": 11744,
+      "low_price": 11462,
+      "rank": 11,
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "HDFCAMC",
@@ -156,7 +178,9 @@
       "open_price": 2695,
       "high_price": 2762.7,
       "low_price": 2684.2,
-      "rank": 12
+      "rank": 12,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "FORTIS",
@@ -169,7 +193,9 @@
       "open_price": 871.5,
       "high_price": 892.8,
       "low_price": 870.4,
-      "rank": 13
+      "rank": 13,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "MFSL",
@@ -182,7 +208,9 @@
       "open_price": 1383.2,
       "high_price": 1421.9,
       "low_price": 1375.3,
-      "rank": 14
+      "rank": 14,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CDSL",
@@ -195,7 +223,9 @@
       "open_price": 1396,
       "high_price": 1438.7,
       "low_price": 1386.1,
-      "rank": 15
+      "rank": 15,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CROMPTON",
@@ -208,7 +238,9 @@
       "open_price": 203,
       "high_price": 210,
       "low_price": 202.67,
-      "rank": 16
+      "rank": 16,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "MANKIND",
@@ -221,7 +253,9 @@
       "open_price": 2757.9,
       "high_price": 2819,
       "low_price": 2755.1,
-      "rank": 17
+      "rank": 17,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "HINDALCO",
@@ -234,7 +268,9 @@
       "open_price": 910,
       "high_price": 928.05,
       "low_price": 909,
-      "rank": 18
+      "rank": 18,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "TORNTPHARM",
@@ -247,7 +283,9 @@
       "open_price": 5017,
       "high_price": 5093,
       "low_price": 5003.5,
-      "rank": 19
+      "rank": 19,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "PRESTIGE",
@@ -260,7 +298,9 @@
       "open_price": 1773.8,
       "high_price": 1825.3,
       "low_price": 1765.1,
-      "rank": 20
+      "rank": 20,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     }
   ],
   "losers": [
@@ -275,7 +315,9 @@
       "open_price": 219,
       "high_price": 221.23,
       "low_price": 200,
-      "rank": 1
+      "rank": 1,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "UNIONBANK",
@@ -288,7 +330,9 @@
       "open_price": 209.9,
       "high_price": 209.9,
       "low_price": 200.06,
-      "rank": 2
+      "rank": 2,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "HEROMOTOCO",
@@ -301,7 +345,9 @@
       "open_price": 5316,
       "high_price": 5320,
       "low_price": 5125.5,
-      "rank": 3
+      "rank": 3,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "PNB",
@@ -314,7 +360,9 @@
       "open_price": 148.2,
       "high_price": 148.7,
       "low_price": 143.71,
-      "rank": 4
+      "rank": 4,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CANBK",
@@ -327,7 +375,9 @@
       "open_price": 133.5,
       "high_price": 134.08,
       "low_price": 130.2,
-      "rank": 5
+      "rank": 5,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "GMRAIRPORT",
@@ -340,7 +390,9 @@
       "open_price": 96,
       "high_price": 96.28,
       "low_price": 92.13,
-      "rank": 6
+      "rank": 6,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "BANKINDIA",
@@ -353,7 +405,9 @@
       "open_price": 178.21,
       "high_price": 178.26,
       "low_price": 171.82,
-      "rank": 7
+      "rank": 7,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "IDEA",
@@ -366,7 +420,9 @@
       "open_price": 11.8,
       "high_price": 11.85,
       "low_price": 11.19,
-      "rank": 8
+      "rank": 8,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "TATAELXSI",
@@ -379,7 +435,9 @@
       "open_price": 3917.5,
       "high_price": 3946.9,
       "low_price": 3790.5,
-      "rank": 9
+      "rank": 9,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "PAYTM",
@@ -392,7 +450,9 @@
       "open_price": 1687,
       "high_price": 1699.8,
       "low_price": 1638.4,
-      "rank": 10
+      "rank": 10,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "MAHABANK",
@@ -405,7 +465,9 @@
       "open_price": 107.16,
       "high_price": 107.56,
       "low_price": 102.31,
-      "rank": 11
+      "rank": 11,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "KARURVYSYA",
@@ -418,7 +480,9 @@
       "open_price": 329,
       "high_price": 329.85,
       "low_price": 313.95,
-      "rank": 12
+      "rank": 12,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "KPITTECH",
@@ -431,7 +495,9 @@
       "open_price": 562,
       "high_price": 564.45,
       "low_price": 542,
-      "rank": 13
+      "rank": 13,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "INOXWIND",
@@ -444,7 +510,9 @@
       "open_price": 50.5,
       "high_price": 51.56,
       "low_price": 48.7,
-      "rank": 14
+      "rank": 14,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "UPL",
@@ -457,7 +525,9 @@
       "open_price": 548.7,
       "high_price": 548.7,
       "low_price": 527.1,
-      "rank": 15
+      "rank": 15,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "PREMIERENE",
@@ -470,7 +540,9 @@
       "open_price": 815.5,
       "high_price": 820,
       "low_price": 792.9,
-      "rank": 16
+      "rank": 16,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "GLENMARK",
@@ -483,7 +555,9 @@
       "open_price": 3019,
       "high_price": 3082.5,
       "low_price": 2925.7,
-      "rank": 17
+      "rank": 17,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "COLPAL",
@@ -496,7 +570,9 @@
       "open_price": 1726.4,
       "high_price": 1735.6,
       "low_price": 1681.9,
-      "rank": 18
+      "rank": 18,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "BANKBARODA",
@@ -509,7 +585,9 @@
       "open_price": 297.75,
       "high_price": 300.2,
       "low_price": 291.55,
-      "rank": 19
+      "rank": 19,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "TVSMOTOR",
@@ -522,7 +600,9 @@
       "open_price": 4399,
       "high_price": 4400,
       "low_price": 4240,
-      "rank": 20
+      "rank": 20,
+      "rank_change_str": "- 0",
+      "rank_change": 0
     }
   ]
 }

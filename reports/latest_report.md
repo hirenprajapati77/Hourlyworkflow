@@ -1,67 +1,64 @@
-# NSE F&O Gainers/Losers - 2026-12-12 0830 IST
+# NSE F&O Gainers/Losers - 2026-12-15 0626 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 SWIGGY (+12.67%)
-- #2 CROMPTON (+4.97%)
-- #3 TVSMOTOR (+3.70%)
-- #4 TMPV (+3.35%)
-- #5 JSWENERGY (+3.23%)
-- #6 BPCL (+3.11%)
-- #7 AXISBANK (+3.05%)
-- #8 INDIGO (+2.75%)
-- #9 LODHA (+2.71%)
-- #10 MOTHERSON (+2.58%)
+- #1 PATANJALI (+6.13%)
+- #2 ANGELONE (+4.72%)
+- #3 CAMS (+4.70%)
+- #4 NAM-INDIA (+4.55%)
+- #5 LODHA (+4.44%)
+- #6 FORCEMOT (+4.18%)
+- #7 SUNPHARMA (+3.32%)
+- #8 GODREJPROP (+3.28%)
+- #9 KFINTECH (+2.95%)
+- #10 COROMANDEL (+2.81%)
 
-**Consistent top-5 leaders across all snapshots:** SWIGGY, CROMPTON, TVSMOTOR, TMPV, JSWENERGY
+**Consistent top-5 leaders across all snapshots:** PATANJALI, ANGELONE, CAMS, NAM-INDIA, LODHA
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 PIIND (-15.27%)
-- #2 PATANJALI (-15.20%)
-- #3 GVT&D (-4.04%)
-- #4 APARINDS (-3.55%)
-- #5 POWERINDIA (-3.49%)
-- #6 DRREDDY (-3.47%)
-- #7 KPITTECH (-3.09%)
-- #8 KARURVYSYA (-3.09%)
-- #9 CDSL (-2.98%)
-- #10 KALYANKJIL (-2.98%)
+- #1 SWIGGY (-5.99%)
+- #2 UNIONBANK (-5.05%)
+- #3 HEROMOTOCO (-4.45%)
+- #4 PNB (-4.01%)
+- #5 CANBK (-3.58%)
+- #6 GMRAIRPORT (-3.52%)
+- #7 BANKINDIA (-3.34%)
+- #8 IDEA (-3.32%)
+- #9 TATAELXSI (-3.04%)
+- #10 PAYTM (-3.02%)
 
-**Consistent bottom-5 laggards across all snapshots:** PIIND, PATANJALI, GVT&D, APARINDS, POWERINDIA
+**Consistent bottom-5 laggards across all snapshots:** SWIGGY, UNIONBANK, HEROMOTOCO, PNB, CANBK
 
 ## 🚀 Direct High Rank Entries
 - None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: TMPV, JSWENERGY, JUBLFOOD, ASHOKLEY, DATAPATTNS
-- Energy: BPCL, HINDPETRO
-- Tech/Internet: SWIGGY
-- Consumer Durables: CROMPTON
-- Auto: TVSMOTOR
-- Banking: AXISBANK
-- Aviation: INDIGO
-- Realty: LODHA
-- Auto Ancillary: MOTHERSON
-- Chemicals: PIDILITIND
+- Other/Unmapped: PATANJALI, CAMS, COROMANDEL, NAVINFLUOR, FORTIS, MFSL, CDSL
+- NBFC/Finance: ANGELONE, NAM-INDIA, HDFCAMC
+- Realty: LODHA, GODREJPROP
+- Auto: FORCEMOT
+- Pharma: SUNPHARMA
+- Fintech/Tech: KFINTECH
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: PATANJALI, APARINDS, KPITTECH, KARURVYSYA, CDSL, KALYANKJIL, TATAELXSI
-- Capital Goods: GVT&D, POWERINDIA, CGPOWER
-- Chemicals: PIIND
-- Pharma: DRREDDY
-- NBFC/Finance: MUTHOOTFIN
-- Clean Energy: PREMIERENE
-- IT: MPHASIS
+- Other/Unmapped: BANKINDIA, TATAELXSI, MAHABANK, KARURVYSYA, KPITTECH, INOXWIND
+- Banking: UNIONBANK, PNB, CANBK
+- Tech/Internet: SWIGGY
+- Auto: HEROMOTOCO
+- Infrastructure: GMRAIRPORT
+- Telecom: IDEA
+- Fintech/Tech: PAYTM
+- Chemicals: UPL
 
 ## 🟢 Strongest Bullish Theme
-**Energy** leads gainers with 2 names in the top 15: BPCL, HINDPETRO
+**NBFC/Finance** leads gainers with 3 names in the top 15: ANGELONE, NAM-INDIA, HDFCAMC
 
 ## 🔴 Weakest Bearish Theme
-**Capital Goods** leads losers with 3 names in the top 15: GVT&D, POWERINDIA, CGPOWER
+**Banking** leads losers with 3 names in the top 15: UNIONBANK, PNB, CANBK
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in SWIGGY, CROMPTON, TVSMOTOR; Energy sector rotation on the buy side; pressure building in Capital Goods.
+Session theme: sustained strength in PATANJALI, ANGELONE, CAMS; NBFC/Finance sector rotation on the buy side; pressure building in Banking.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

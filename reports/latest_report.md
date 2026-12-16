@@ -1,84 +1,81 @@
-# NSE F&O Gainers/Losers - 2026-12-16 0938 IST
+# NSE F&O Gainers/Losers - 2026-12-16 0958 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 DATAPATTNS (+5.28%)
-- #2 BHEL (+2.17%)
-- #3 WAAREEENER (+2.17%)
-- #4 SOLARINDS (+1.99%)
-- #5 SUZLON (+1.86%)
-- #6 PATANJALI (+1.84%)
-- #7 POWERINDIA (+1.43%)
-- #8 GLENMARK (+1.42%)
-- #9 SIEMENS (+1.38%)
-- #10 JSWSTEEL (+1.34%)
+- #1 DATAPATTNS (+6.39%)
+- #2 CONCOR (+2.34%)
+- #3 BHEL (+2.07%)
+- #4 TATASTEEL (+1.71%)
+- #5 JSWSTEEL (+1.68%)
+- #6 JINDALSTEL (+1.62%)
+- #7 MUTHOOTFIN (+1.52%)
+- #8 TORNTPHARM (+1.45%)
+- #9 SIEMENS (+1.45%)
+- #10 GLENMARK (+1.28%)
 
-**New entrants this session:** DATAPATTNS, BHEL, WAAREEENER, SOLARINDS, SUZLON, PATANJALI, POWERINDIA, SIEMENS, JSWSTEEL, ENRIN, INDUSINDBK, JINDALSTEL, PREMIERENE, LODHA, VBL, ETERNAL, OBEROIRLTY, VEDL, TORNTPHARM
+**New entrants this session:** CONCOR, TATASTEEL, MUTHOOTFIN, FORCEMOT, GVT&D, MAXHEALTH, CGPOWER
+
+**Sharp rank climbs:**
+- TORNTPHARM: rank 20 → 8 (+12)
+- JINDALSTEL: rank 13 → 6 (+7)
+- JSWSTEEL: rank 10 → 5 (+5)
+
+**Fading gainers (dropping ranks):**
+- WAAREEENER: rank 3 → 20 (-17)
+- SOLARINDS: rank 4 → 18 (-14)
+- SUZLON: rank 5 → 14 (-9)
+- POWERINDIA: rank 7 → 13 (-6)
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 MAHABANK (-9.85%)
-- #2 UJJIVANSFB (-5.38%)
-- #3 BANKINDIA (-3.96%)
-- #4 UNIONBANK (-3.10%)
-- #5 KPITTECH (-2.84%)
-- #6 HCLTECH (-2.80%)
-- #7 LTF (-2.62%)
-- #8 INDIANB (-2.53%)
-- #9 TVSMOTOR (-2.32%)
-- #10 INFY (-2.28%)
+- #1 MAHABANK (-10.37%)
+- #2 UJJIVANSFB (-5.57%)
+- #3 BANKINDIA (-4.39%)
+- #4 UNIONBANK (-3.60%)
+- #5 KPITTECH (-3.51%)
+- #6 HCLTECH (-3.46%)
+- #7 INFY (-3.09%)
+- #8 INDIANB (-2.89%)
+- #9 LTM (-2.87%)
+- #10 TRENT (-2.77%)
 
-**New weak entrants this session:** MAHABANK, UJJIVANSFB, BANKINDIA, UNIONBANK, KPITTECH, HCLTECH, LTF, INDIANB, TVSMOTOR, LTM, CANBK, NAUKRI, BLUESTARCO, JUBLFOOD, TATAELXSI, SONACOMS, IDFCFIRSTB, BANKBARODA
+**New weak entrants this session:** TRENT, PIIND, MPHASIS, OFSS, PERSISTENT
 
-**Sharp downside acceleration (worsening rank):**
-- INFY: rank 15 → 10
+**Recovering losers (climbing out of bottom ranks):**
+- TVSMOTOR: rank 9 → 20
+- LTF: rank 7 → 12
 
 ## 🚀 Direct High Rank Entries
-- DATAPATTNS: entered directly at rank #1 (Gainer, +5.28%) - no earlier presence
-- BHEL: entered directly at rank #2 (Gainer, +2.17%) - no earlier presence
-- WAAREEENER: entered directly at rank #3 (Gainer, +2.17%) - no earlier presence
-- SOLARINDS: entered directly at rank #4 (Gainer, +1.99%) - no earlier presence
-- SUZLON: entered directly at rank #5 (Gainer, +1.86%) - no earlier presence
-- PATANJALI: entered directly at rank #6 (Gainer, +1.84%) - no earlier presence
-- POWERINDIA: entered directly at rank #7 (Gainer, +1.43%) - no earlier presence
-- SIEMENS: entered directly at rank #9 (Gainer, +1.38%) - no earlier presence
-- JSWSTEEL: entered directly at rank #10 (Gainer, +1.34%) - no earlier presence
-- MAHABANK: entered directly at rank #1 (Loser, -9.85%) - no earlier presence
-- UJJIVANSFB: entered directly at rank #2 (Loser, -5.38%) - no earlier presence
-- BANKINDIA: entered directly at rank #3 (Loser, -3.96%) - no earlier presence
-- UNIONBANK: entered directly at rank #4 (Loser, -3.10%) - no earlier presence
-- KPITTECH: entered directly at rank #5 (Loser, -2.84%) - no earlier presence
-- HCLTECH: entered directly at rank #6 (Loser, -2.80%) - no earlier presence
-- LTF: entered directly at rank #7 (Loser, -2.62%) - no earlier presence
-- INDIANB: entered directly at rank #8 (Loser, -2.53%) - no earlier presence
-- TVSMOTOR: entered directly at rank #9 (Loser, -2.32%) - no earlier presence
+- CONCOR: entered directly at rank #2 (Gainer, +2.34%) - no earlier presence
+- TATASTEEL: entered directly at rank #4 (Gainer, +1.71%) - no earlier presence
+- MUTHOOTFIN: entered directly at rank #7 (Gainer, +1.52%) - no earlier presence
+- TRENT: entered directly at rank #10 (Loser, -2.77%) - no earlier presence
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: DATAPATTNS, WAAREEENER, SUZLON, PATANJALI, ENRIN
-- Capital Goods: BHEL, POWERINDIA, SIEMENS
-- Metal: JSWSTEEL, JINDALSTEL
-- Defense: SOLARINDS
-- Pharma: GLENMARK
-- Banking: INDUSINDBK
-- Clean Energy: PREMIERENE
-- Realty: LODHA
+- Capital Goods: BHEL, SIEMENS, GVT&D, POWERINDIA, LT
+- Metal: TATASTEEL, JSWSTEEL, JINDALSTEL
+- Other/Unmapped: DATAPATTNS, SUZLON
+- Pharma: TORNTPHARM, GLENMARK
+- Logistics: CONCOR
+- NBFC/Finance: MUTHOOTFIN
+- Auto: FORCEMOT
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: MAHABANK, UJJIVANSFB, BANKINDIA, KPITTECH, INDIANB, CUB, BLUESTARCO
+- Other/Unmapped: MAHABANK, UJJIVANSFB, BANKINDIA, KPITTECH, INDIANB
+- Banking: UNIONBANK, BANDHANBNK, CANBK, IDFCFIRSTB
 - IT: HCLTECH, INFY, LTM
-- Banking: UNIONBANK, CANBK
+- Retail: TRENT
 - NBFC/Finance: LTF
-- Auto: TVSMOTOR
-- Tech/Internet: NAUKRI
+- Chemicals: PIIND
 
 ## 🟢 Strongest Bullish Theme
-**Capital Goods** leads gainers with 3 names in the top 15: BHEL, POWERINDIA, SIEMENS
+**Capital Goods** leads gainers with 5 names in the top 15: BHEL, SIEMENS, GVT&D, POWERINDIA, LT
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 3 names in the top 15: HCLTECH, INFY, LTM
+**Banking** leads losers with 4 names in the top 15: UNIONBANK, BANDHANBNK, CANBK, IDFCFIRSTB
 
 ## 📊 Final Market Conclusion
-Session theme: fresh momentum bursts in DATAPATTNS, BHEL, WAAREEENER; Capital Goods sector rotation on the buy side; pressure building in IT.
+Session theme: fresh momentum bursts in CONCOR, TATASTEEL, MUTHOOTFIN; Capital Goods sector rotation on the buy side; pressure building in Banking.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

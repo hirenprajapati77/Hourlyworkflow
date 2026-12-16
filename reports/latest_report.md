@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-16 0627 IST
+# NSE F&O Gainers/Losers - 2026-12-16 0731 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -47,12 +47,13 @@
 - Other/Unmapped: PATANJALI, SYRMA, CUB, ACUTAAS
 - Energy: GAIL, PETRONET
 - FMCG: VMM, RADICO
-- Realty: PRESTIGE, OBEROIRLTY
 - Exchanges/Finance: MCX
 - Fintech/Tech: KFINTECH
+- Realty: PRESTIGE
 - Chemicals: UPL
 - Fintech/Insurance: POLICYBZR
 - Banking: INDUSINDBK
+- IT: INFY
 
 ## 🟢 Strongest Bullish Theme
 **Pharma** leads gainers with 3 names in the top 15: GLENMARK, SUNPHARMA, BIOCON

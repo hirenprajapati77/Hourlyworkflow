@@ -1,79 +1,67 @@
-# NSE F&O Gainers/Losers - 2026-12-15 1246 IST
+# NSE F&O Gainers/Losers - 2026-12-16 0539 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 SWIGGY (+5.58%)
-- #2 PGEL (+4.35%)
-- #3 MPHASIS (+4.07%)
-- #4 TVSMOTOR (+2.82%)
-- #5 TECHM (+2.32%)
-- #6 BHARATFORG (+2.30%)
-- #7 UNOMINDA (+2.26%)
-- #8 BLUESTARCO (+2.10%)
-- #9 NAUKRI (+1.97%)
-- #10 BAJAJ-AUTO (+1.95%)
+- #1 SWIGGY (+5.78%)
+- #2 JUBLFOOD (+4.82%)
+- #3 PGEL (+4.40%)
+- #4 GLENMARK (+4.37%)
+- #5 MPHASIS (+4.33%)
+- #6 BHARATFORG (+3.14%)
+- #7 COROMANDEL (+2.93%)
+- #8 SUNPHARMA (+2.59%)
+- #9 KALYANKJIL (+2.54%)
+- #10 NAUKRI (+2.52%)
 
-**New entrants this session:** BLUESTARCO
-
-**Sharp rank climbs:**
-- PGEL: rank 11 → 2 (+9)
-- NAUKRI: rank 17 → 9 (+8)
-- INOXWIND: rank 19 → 12 (+7)
-
-**Fading gainers (dropping ranks):**
-- COROMANDEL: rank 7 → 13 (-6)
-- HINDPETRO: rank 8 → 14 (-6)
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 GAIL (-5.45%)
-- #2 PATANJALI (-5.07%)
-- #3 VMM (-5.06%)
-- #4 RADICO (-4.13%)
-- #5 PRESTIGE (-3.62%)
-- #6 MCX (-3.07%)
-- #7 PETRONET (-2.90%)
-- #8 KFINTECH (-2.76%)
-- #9 SYRMA (-2.24%)
-- #10 OBEROIRLTY (-2.07%)
+- #1 GAIL (-7.08%)
+- #2 PATANJALI (-6.91%)
+- #3 PETRONET (-4.90%)
+- #4 VMM (-4.72%)
+- #5 RADICO (-4.45%)
+- #6 MCX (-3.97%)
+- #7 KFINTECH (-3.14%)
+- #8 PRESTIGE (-3.10%)
+- #9 SYRMA (-3.08%)
+- #10 UPL (-3.00%)
 
-**New weak entrants this session:** KOTAKBANK
-
-**Sharp downside acceleration (worsening rank):**
-- PRESTIGE: rank 10 → 5
-
-**Recovering losers (climbing out of bottom ranks):**
-- INDUSINDBK: rank 12 → 19
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- BLUESTARCO: entered directly at rank #8 (Gainer, +2.10%) - no earlier presence
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: PGEL, BLUESTARCO, INOXWIND, COROMANDEL
-- IT: MPHASIS, TECHM, TCS
+- Other/Unmapped: JUBLFOOD, PGEL, COROMANDEL, KALYANKJIL, INOXWIND
+- Pharma: GLENMARK, SUNPHARMA, BIOCON
 - Tech/Internet: SWIGGY, NAUKRI
-- Auto: TVSMOTOR, BAJAJ-AUTO
 - Auto Ancillary: BHARATFORG, UNOMINDA
-- Energy: HINDPETRO
+- IT: MPHASIS
 - Insurance: SBILIFE
+- Capital Goods: LT
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: PATANJALI, SYRMA, CAMS, ACUTAAS
-- NBFC/Finance: HDFCAMC, NAM-INDIA, ANGELONE
+- Other/Unmapped: PATANJALI, SYRMA, CUB, ACUTAAS
 - Energy: GAIL, PETRONET
 - FMCG: VMM, RADICO
-- Realty: PRESTIGE, OBEROIRLTY
 - Exchanges/Finance: MCX
 - Fintech/Tech: KFINTECH
+- Realty: PRESTIGE
+- Chemicals: UPL
+- Fintech/Insurance: POLICYBZR
+- Banking: INDUSINDBK
+- IT: INFY
 
 ## 🟢 Strongest Bullish Theme
-**IT** leads gainers with 3 names in the top 15: MPHASIS, TECHM, TCS
+**Pharma** leads gainers with 3 names in the top 15: GLENMARK, SUNPHARMA, BIOCON
 
 ## 🔴 Weakest Bearish Theme
-**NBFC/Finance** leads losers with 3 names in the top 15: HDFCAMC, NAM-INDIA, ANGELONE
+**Energy** leads losers with 2 names in the top 15: GAIL, PETRONET
 
 ## 📊 Final Market Conclusion
-Session theme: fresh momentum bursts in BLUESTARCO; IT sector rotation on the buy side; pressure building in NBFC/Finance.
+Session theme: Pharma sector rotation on the buy side; pressure building in Energy.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

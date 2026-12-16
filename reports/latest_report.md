@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-16 0539 IST
+# NSE F&O Gainers/Losers - 2026-12-16 0606 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 KALYANKJIL (+2.54%)
 - #10 NAUKRI (+2.52%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** SWIGGY, JUBLFOOD, PGEL, GLENMARK, MPHASIS
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 SYRMA (-3.08%)
 - #10 UPL (-3.00%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** GAIL, PATANJALI, PETRONET, VMM, RADICO
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -47,13 +47,12 @@
 - Other/Unmapped: PATANJALI, SYRMA, CUB, ACUTAAS
 - Energy: GAIL, PETRONET
 - FMCG: VMM, RADICO
+- Realty: PRESTIGE, OBEROIRLTY
 - Exchanges/Finance: MCX
 - Fintech/Tech: KFINTECH
-- Realty: PRESTIGE
 - Chemicals: UPL
 - Fintech/Insurance: POLICYBZR
 - Banking: INDUSINDBK
-- IT: INFY
 
 ## 🟢 Strongest Bullish Theme
 **Pharma** leads gainers with 3 names in the top 15: GLENMARK, SUNPHARMA, BIOCON
@@ -62,6 +61,6 @@
 **Energy** leads losers with 2 names in the top 15: GAIL, PETRONET
 
 ## 📊 Final Market Conclusion
-Session theme: Pharma sector rotation on the buy side; pressure building in Energy.
+Session theme: sustained strength in SWIGGY, JUBLFOOD, PGEL; Pharma sector rotation on the buy side; pressure building in Energy.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

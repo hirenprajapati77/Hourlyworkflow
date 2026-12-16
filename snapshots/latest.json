@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-16T05:39:03.522241+05:30",
-  "label": "2026-12-16_0539",
+  "captured_at_ist": "2026-12-16T06:06:49.148592+05:30",
+  "label": "2026-12-16_0606",
   "gainers": [
     {
       "symbol": "SWIGGY",
@@ -515,21 +515,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "INFY",
-      "series": "EQ",
-      "ltp": 1164.1,
-      "pct_change": -2.11,
-      "prev_close": 1189.2,
-      "volume": "85.43 L",
-      "value": "1,002.52 Cr",
-      "open_price": 1184.5,
-      "high_price": 1187,
-      "low_price": 1164.1,
-      "rank": 15,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "OBEROIRLTY",
       "series": "EQ",
       "ltp": 1865,
@@ -540,9 +525,24 @@
       "open_price": 1912,
       "high_price": 1917.3,
       "low_price": 1859.6,
+      "rank": 15,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "INFY",
+      "series": "EQ",
+      "ltp": 1164.1,
+      "pct_change": -2.11,
+      "prev_close": 1189.2,
+      "volume": "85.43 L",
+      "value": "1,002.52 Cr",
+      "open_price": 1184.5,
+      "high_price": 1187,
+      "low_price": 1164.1,
       "rank": 16,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "BANDHANBNK",

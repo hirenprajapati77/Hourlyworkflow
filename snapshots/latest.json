@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-16T06:06:49.148592+05:30",
-  "label": "2026-12-16_0606",
+  "captured_at_ist": "2026-12-16T06:27:23.003616+05:30",
+  "label": "2026-12-16_0627",
   "gainers": [
     {
       "symbol": "SWIGGY",
@@ -526,8 +526,8 @@
       "high_price": 1917.3,
       "low_price": 1859.6,
       "rank": 15,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "INFY",
@@ -541,8 +541,8 @@
       "high_price": 1187,
       "low_price": 1164.1,
       "rank": 16,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "BANDHANBNK",

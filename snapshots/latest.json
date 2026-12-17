@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-17T16:59:59.418070+05:30",
-  "label": "2026-12-17_1659",
+  "captured_at_ist": "2026-12-17T20:00:34.724021+05:30",
+  "label": "2026-12-17_2000",
   "gainers": [
     {
       "symbol": "ZYDUSLIFE",
@@ -500,21 +500,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "DABUR",
-      "series": "EQ",
-      "ltp": 394.35,
-      "pct_change": -1.85,
-      "prev_close": 401.8,
-      "volume": "10.59 L",
-      "value": "41.90 Cr",
-      "open_price": 401,
-      "high_price": 401,
-      "low_price": 392,
-      "rank": 14,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "UNOMINDA",
       "series": "EQ",
       "ltp": 1414.5,
@@ -525,9 +510,24 @@
       "open_price": 1441.1,
       "high_price": 1441.2,
       "low_price": 1401,
+      "rank": 14,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "DABUR",
+      "series": "EQ",
+      "ltp": 394.35,
+      "pct_change": -1.85,
+      "prev_close": 401.8,
+      "volume": "10.59 L",
+      "value": "41.90 Cr",
+      "open_price": 401,
+      "high_price": 401,
+      "low_price": 392,
       "rank": 15,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "SHRIRAMFIN",
@@ -575,21 +575,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "AMBUJACEM",
-      "series": "EQ",
-      "ltp": 344.85,
-      "pct_change": -1.75,
-      "prev_close": 351,
-      "volume": "22.84 L",
-      "value": "79.26 Cr",
-      "open_price": 350.05,
-      "high_price": 352.6,
-      "low_price": 343,
-      "rank": 19,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "MANAPPURAM",
       "series": "EQ",
       "ltp": 252.5,
@@ -600,9 +585,24 @@
       "open_price": 256.8,
       "high_price": 256.85,
       "low_price": 251,
+      "rank": 19,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "series": "EQ",
+      "ltp": 344.85,
+      "pct_change": -1.75,
+      "prev_close": 351,
+      "volume": "22.84 L",
+      "value": "79.26 Cr",
+      "open_price": 350.05,
+      "high_price": 352.6,
+      "low_price": 343,
       "rank": 20,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     }
   ]
 }

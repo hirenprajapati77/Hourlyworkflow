@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-17 1659 IST
+# NSE F&O Gainers/Losers - 2026-12-17 2000 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -45,8 +45,8 @@
 - Tech/Internet: SWIGGY
 - Fintech/Insurance: POLICYBZR
 - Exchanges/Finance: BSE
-- FMCG: DABUR
 - Auto Ancillary: UNOMINDA
+- FMCG: DABUR
 
 ## 🟢 Strongest Bullish Theme
 **FMCG** leads gainers with 2 names in the top 15: VMM, VBL

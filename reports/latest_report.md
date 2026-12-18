@@ -1,60 +1,67 @@
-# NSE F&O Gainers/Losers - 2026-12-17 2144 IST
+# NSE F&O Gainers/Losers - 2026-12-18 1555 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 ZYDUSLIFE (+6.41%)
-- #2 ATHERENERG (+6.09%)
-- #3 VMM (+6.07%)
-- #4 APARINDS (+5.61%)
-- #5 SYRMA (+5.33%)
-- #6 GLENMARK (+5.31%)
-- #7 APLAPOLLO (+5.05%)
-- #8 ANANDRATHI (+4.03%)
-- #9 VBL (+3.89%)
-- #10 TATAELXSI (+3.82%)
+- #1 BSE (+9.21%)
+- #2 CUB (+7.57%)
+- #3 YESBANK (+4.79%)
+- #4 SUNPHARMA (+4.62%)
+- #5 CIPLA (+4.54%)
+- #6 BANKINDIA (+4.35%)
+- #7 BANKBARODA (+4.07%)
+- #8 APARINDS (+4.01%)
+- #9 UNIONBANK (+3.80%)
+- #10 PERSISTENT (+3.78%)
+
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 PATANJALI (-5.15%)
-- #2 SWIGGY (-4.67%)
-- #3 LTM (-3.00%)
-- #4 INFY (-2.89%)
-- #5 GODREJPROP (-2.67%)
-- #6 TCS (-2.62%)
-- #7 AMBER (-2.60%)
-- #8 ICICILIFE (-2.56%)
-- #9 PRESTIGE (-2.18%)
-- #10 POLICYBZR (-2.15%)
+- #1 WAAREEENER (-8.28%)
+- #2 PREMIERENE (-7.22%)
+- #3 PHOENIXLTD (-4.54%)
+- #4 RADICO (-3.45%)
+- #5 UNOMINDA (-2.65%)
+- #6 PRESTIGE (-2.31%)
+- #7 INDIGO (-2.24%)
+- #8 PNBHOUSING (-2.20%)
+- #9 SONACOMS (-2.07%)
+- #10 BDL (-1.99%)
+
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: ZYDUSLIFE, ATHERENERG, APARINDS, SYRMA, APLAPOLLO, ANANDRATHI, TATAELXSI, KPITTECH, LAURUSLABS
-- FMCG: VMM, VBL
-- Pharma: GLENMARK
-- Capital Goods: POWERINDIA
-- Banking: IDFCFIRSTB
-- Energy: PETRONET
+- Other/Unmapped: CUB, YESBANK, BANKINDIA, APARINDS, INDIANB
+- Banking: BANKBARODA, UNIONBANK, PNB, CANBK
+- Pharma: SUNPHARMA, CIPLA, LUPIN
+- Exchanges/Finance: BSE
+- IT: PERSISTENT
+- Consumer Durables: CROMPTON
 
 **Loser-side sector concentration (top 15):**
-- IT: LTM, INFY, TCS, HCLTECH, MPHASIS
-- Other/Unmapped: PATANJALI, AMBER, ICICILIFE
-- Realty: GODREJPROP, PRESTIGE
-- Tech/Internet: SWIGGY
-- Fintech/Insurance: POLICYBZR
-- Exchanges/Finance: BSE
-- Auto Ancillary: UNOMINDA
-- FMCG: DABUR
+- Realty: PHOENIXLTD, PRESTIGE, DLF
+- Auto Ancillary: UNOMINDA, SONACOMS
+- Telecom: INDUSTOWER, BHARTIARTL
+- Other/Unmapped: WAAREEENER
+- Clean Energy: PREMIERENE
+- FMCG: RADICO
+- Aviation: INDIGO
+- NBFC/Finance: PNBHOUSING
+- Defense: BDL
+- Tech/Internet: NAUKRI
+- Banking: AXISBANK
 
 ## 🟢 Strongest Bullish Theme
-**FMCG** leads gainers with 2 names in the top 15: VMM, VBL
+**Banking** leads gainers with 4 names in the top 15: BANKBARODA, UNIONBANK, PNB, CANBK
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 5 names in the top 15: LTM, INFY, TCS, HCLTECH, MPHASIS
+**Realty** leads losers with 3 names in the top 15: PHOENIXLTD, PRESTIGE, DLF
 
 ## 📊 Final Market Conclusion
-Session theme: FMCG sector rotation on the buy side; pressure building in IT.
+Session theme: Banking sector rotation on the buy side; pressure building in Realty.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-18T16:29:49.389137+05:30",
-  "label": "2026-12-18_1629",
+  "captured_at_ist": "2026-12-18T17:42:59.938893+05:30",
+  "label": "2026-12-18_1742",
   "gainers": [
     {
       "symbol": "BSE",
@@ -213,21 +213,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "CANBK",
-      "series": "EQ",
-      "ltp": 129.55,
-      "pct_change": 3.31,
-      "prev_close": 125.4,
-      "volume": "246.30 L",
-      "value": "313.99 Cr",
-      "open_price": 126,
-      "high_price": 129.55,
-      "low_price": 125,
-      "rank": 15,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
-    },
-    {
       "symbol": "ALKEM",
       "series": "EQ",
       "ltp": 5392.5,
@@ -238,6 +223,21 @@
       "open_price": 5245,
       "high_price": 5441.5,
       "low_price": 5194.5,
+      "rank": 15,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "CANBK",
+      "series": "EQ",
+      "ltp": 129.55,
+      "pct_change": 3.31,
+      "prev_close": 125.4,
+      "volume": "246.30 L",
+      "value": "313.99 Cr",
+      "open_price": 126,
+      "high_price": 129.55,
+      "low_price": 125,
       "rank": 16,
       "rank_change_str": "\u25bc -1",
       "rank_change": -1

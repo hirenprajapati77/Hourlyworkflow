@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-18T21:06:51.725477+05:30",
-  "label": "2026-12-18_2106",
+  "captured_at_ist": "2026-12-18T21:23:33.834110+05:30",
+  "label": "2026-12-18_2123",
   "gainers": [
     {
       "symbol": "BSE",
@@ -224,8 +224,8 @@
       "high_price": 129.55,
       "low_price": 125,
       "rank": 15,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "ALKEM",
@@ -239,8 +239,8 @@
       "high_price": 5441.5,
       "low_price": 5194.5,
       "rank": 16,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "COFORGE",

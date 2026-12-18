@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-18 1555 IST
+# NSE F&O Gainers/Losers - 2026-12-18 1612 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 UNIONBANK (+3.80%)
 - #10 PERSISTENT (+3.78%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** BSE, CUB, YESBANK, SUNPHARMA, CIPLA
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,16 +28,16 @@
 - #9 SONACOMS (-2.07%)
 - #10 BDL (-1.99%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** WAAREEENER, PREMIERENE, PHOENIXLTD, RADICO, UNOMINDA
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
 - Other/Unmapped: CUB, YESBANK, BANKINDIA, APARINDS, INDIANB
-- Banking: BANKBARODA, UNIONBANK, PNB, CANBK
-- Pharma: SUNPHARMA, CIPLA, LUPIN
+- Pharma: SUNPHARMA, CIPLA, LUPIN, ALKEM
+- Banking: BANKBARODA, UNIONBANK, PNB
 - Exchanges/Finance: BSE
 - IT: PERSISTENT
 - Consumer Durables: CROMPTON
@@ -56,12 +56,12 @@
 - Banking: AXISBANK
 
 ## 🟢 Strongest Bullish Theme
-**Banking** leads gainers with 4 names in the top 15: BANKBARODA, UNIONBANK, PNB, CANBK
+**Pharma** leads gainers with 4 names in the top 15: SUNPHARMA, CIPLA, LUPIN, ALKEM
 
 ## 🔴 Weakest Bearish Theme
 **Realty** leads losers with 3 names in the top 15: PHOENIXLTD, PRESTIGE, DLF
 
 ## 📊 Final Market Conclusion
-Session theme: Banking sector rotation on the buy side; pressure building in Realty.
+Session theme: sustained strength in BSE, CUB, YESBANK; Pharma sector rotation on the buy side; pressure building in Realty.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

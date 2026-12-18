@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-18 1612 IST
+# NSE F&O Gainers/Losers - 2026-12-18 1629 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -36,8 +36,8 @@
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
 - Other/Unmapped: CUB, YESBANK, BANKINDIA, APARINDS, INDIANB
-- Pharma: SUNPHARMA, CIPLA, LUPIN, ALKEM
-- Banking: BANKBARODA, UNIONBANK, PNB
+- Banking: BANKBARODA, UNIONBANK, PNB, CANBK
+- Pharma: SUNPHARMA, CIPLA, LUPIN
 - Exchanges/Finance: BSE
 - IT: PERSISTENT
 - Consumer Durables: CROMPTON
@@ -56,12 +56,12 @@
 - Banking: AXISBANK
 
 ## 🟢 Strongest Bullish Theme
-**Pharma** leads gainers with 4 names in the top 15: SUNPHARMA, CIPLA, LUPIN, ALKEM
+**Banking** leads gainers with 4 names in the top 15: BANKBARODA, UNIONBANK, PNB, CANBK
 
 ## 🔴 Weakest Bearish Theme
 **Realty** leads losers with 3 names in the top 15: PHOENIXLTD, PRESTIGE, DLF
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in BSE, CUB, YESBANK; Pharma sector rotation on the buy side; pressure building in Realty.
+Session theme: sustained strength in BSE, CUB, YESBANK; Banking sector rotation on the buy side; pressure building in Realty.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

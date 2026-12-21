@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-21 1709 IST
+# NSE F&O Gainers/Losers - 2026-12-21 1739 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 CUMMINSIND (+1.87%)
 - #10 TITAN (+1.70%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** CROMPTON, HAL, VMM, MAZDOCK, FORCEMOT
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 LUPIN (-5.09%)
 - #10 PREMIERENE (-5.04%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** CUB, MAHABANK, BANKINDIA, INDIANB, KALYANKJIL
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -59,6 +59,6 @@
 **Banking** leads losers with 3 names in the top 15: UNIONBANK, PNB, BANKBARODA
 
 ## 📊 Final Market Conclusion
-Session theme: Defense sector rotation on the buy side; pressure building in Banking.
+Session theme: sustained strength in CROMPTON, HAL, VMM; Defense sector rotation on the buy side; pressure building in Banking.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

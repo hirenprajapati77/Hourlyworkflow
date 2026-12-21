@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-21T18:15:15.141441+05:30",
-  "label": "2026-12-21_1815",
+  "captured_at_ist": "2026-12-21T20:04:59.553282+05:30",
+  "label": "2026-12-21_2004",
   "gainers": [
     {
       "symbol": "CROMPTON",
@@ -421,8 +421,8 @@
       "high_price": 2278,
       "low_price": 2157.4,
       "rank": 8,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "BLUESTARCO",
@@ -436,8 +436,8 @@
       "high_price": 1765.8,
       "low_price": 1672.8,
       "rank": 9,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "PREMIERENE",
@@ -466,8 +466,8 @@
       "high_price": 148.5,
       "low_price": 140.34,
       "rank": 11,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "ADANIENT",
@@ -481,8 +481,8 @@
       "high_price": 2307.9,
       "low_price": 2170,
       "rank": 12,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "KARURVYSYA",

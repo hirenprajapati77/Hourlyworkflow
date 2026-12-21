@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-21 1739 IST
+# NSE F&O Gainers/Losers - 2026-12-21 1815 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -24,8 +24,8 @@
 - #5 KALYANKJIL (-5.71%)
 - #6 WAAREEENER (-5.62%)
 - #7 UNIONBANK (-5.52%)
-- #8 BLUESTARCO (-5.09%)
-- #9 LUPIN (-5.09%)
+- #8 LUPIN (-5.09%)
+- #9 BLUESTARCO (-5.09%)
 - #10 PREMIERENE (-5.04%)
 
 **Consistent bottom-5 laggards across all snapshots:** CUB, MAHABANK, BANKINDIA, INDIANB, KALYANKJIL

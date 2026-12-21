@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-21T17:39:28.418720+05:30",
-  "label": "2026-12-21_1739",
+  "captured_at_ist": "2026-12-21T18:15:15.141441+05:30",
+  "label": "2026-12-21_1815",
   "gainers": [
     {
       "symbol": "CROMPTON",
@@ -410,21 +410,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "BLUESTARCO",
-      "series": "EQ",
-      "ltp": 1689.6,
-      "pct_change": -5.09,
-      "prev_close": 1780.2,
-      "volume": "3.68 L",
-      "value": "62.63 Cr",
-      "open_price": 1765.8,
-      "high_price": 1765.8,
-      "low_price": 1672.8,
-      "rank": 8,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "LUPIN",
       "series": "EQ",
       "ltp": 2168.7,
@@ -435,9 +420,24 @@
       "open_price": 2276.3,
       "high_price": 2278,
       "low_price": 2157.4,
+      "rank": 8,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "series": "EQ",
+      "ltp": 1689.6,
+      "pct_change": -5.09,
+      "prev_close": 1780.2,
+      "volume": "3.68 L",
+      "value": "62.63 Cr",
+      "open_price": 1765.8,
+      "high_price": 1765.8,
+      "low_price": 1672.8,
       "rank": 9,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "PREMIERENE",
@@ -455,21 +455,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "ADANIENT",
-      "series": "EQ",
-      "ltp": 2265.8,
-      "pct_change": -5.03,
-      "prev_close": 2385.8,
-      "volume": "779.24 L",
-      "value": "17,278.99 Cr",
-      "open_price": 2300,
-      "high_price": 2307.9,
-      "low_price": 2170,
-      "rank": 11,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "PNB",
       "series": "EQ",
       "ltp": 141.22,
@@ -480,9 +465,24 @@
       "open_price": 148.36,
       "high_price": 148.5,
       "low_price": 140.34,
+      "rank": 11,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "ADANIENT",
+      "series": "EQ",
+      "ltp": 2265.8,
+      "pct_change": -5.03,
+      "prev_close": 2385.8,
+      "volume": "779.24 L",
+      "value": "17,278.99 Cr",
+      "open_price": 2300,
+      "high_price": 2307.9,
+      "low_price": 2170,
       "rank": 12,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "KARURVYSYA",

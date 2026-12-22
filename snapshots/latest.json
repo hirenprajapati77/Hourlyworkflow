@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-22T17:58:42.373119+05:30",
-  "label": "2026-12-22_1758",
+  "captured_at_ist": "2026-12-22T19:11:04.675819+05:30",
+  "label": "2026-12-22_1911",
   "gainers": [
     {
       "symbol": "LAURUSLABS",
@@ -183,21 +183,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "BANKINDIA",
-      "series": "EQ",
-      "ltp": 162.8,
-      "pct_change": 1.24,
-      "prev_close": 160.8,
-      "volume": "117.95 L",
-      "value": "189.72 Cr",
-      "open_price": 161,
-      "high_price": 163.58,
-      "low_price": 158.45,
-      "rank": 13,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "GLENMARK",
       "series": "EQ",
       "ltp": 3330.8,
@@ -208,9 +193,24 @@
       "open_price": 3289,
       "high_price": 3355.2,
       "low_price": 3270.1,
+      "rank": 13,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "BANKINDIA",
+      "series": "EQ",
+      "ltp": 162.8,
+      "pct_change": 1.24,
+      "prev_close": 160.8,
+      "volume": "117.95 L",
+      "value": "189.72 Cr",
+      "open_price": 161,
+      "high_price": 163.58,
+      "low_price": 158.45,
       "rank": 14,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "TITAN",

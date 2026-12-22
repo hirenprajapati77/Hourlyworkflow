@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-22 1911 IST
+# NSE F&O Gainers/Losers - 2026-12-22 2041 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -41,7 +41,7 @@
 - Auto: FORCEMOT
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: MAHABANK, WAAREEENER, CAMS, ENRIN, SUZLON
+- Other/Unmapped: MAHABANK, WAAREEENER, CAMS, SUZLON, ENRIN
 - NBFC/Finance: ANGELONE, LICHSGFIN, MANAPPURAM
 - Chemicals: SRF, PIIND
 - FMCG: COLPAL, VMM

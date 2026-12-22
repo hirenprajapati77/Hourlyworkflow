@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-22 2232 IST
+# NSE F&O Gainers/Losers - 2026-12-22 2252 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -10,8 +10,8 @@
 - #6 NHPC (+1.93%)
 - #7 SYRMA (+1.64%)
 - #8 DATAPATTNS (+1.53%)
-- #9 PETRONET (+1.50%)
-- #10 VOLTAS (+1.50%)
+- #9 VOLTAS (+1.50%)
+- #10 PETRONET (+1.50%)
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -41,7 +41,7 @@
 - Auto: FORCEMOT
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: MAHABANK, WAAREEENER, CAMS, ENRIN, SUZLON
+- Other/Unmapped: MAHABANK, WAAREEENER, CAMS, SUZLON, ENRIN
 - NBFC/Finance: ANGELONE, LICHSGFIN, MANAPPURAM
 - Chemicals: SRF, PIIND
 - FMCG: COLPAL, VMM

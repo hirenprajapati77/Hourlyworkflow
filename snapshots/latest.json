@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-22T22:32:43.836730+05:30",
-  "label": "2026-12-22_2232",
+  "captured_at_ist": "2026-12-22T22:52:04.711530+05:30",
+  "label": "2026-12-22_2252",
   "gainers": [
     {
       "symbol": "LAURUSLABS",
@@ -123,21 +123,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "PETRONET",
-      "series": "EQ",
-      "ltp": 337.5,
-      "pct_change": 1.5,
-      "prev_close": 332.5,
-      "volume": "12.28 L",
-      "value": "41.00 Cr",
-      "open_price": 334.55,
-      "high_price": 337.5,
-      "low_price": 331.05,
-      "rank": 9,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "VOLTAS",
       "series": "EQ",
       "ltp": 1194,
@@ -148,9 +133,24 @@
       "open_price": 1176.3,
       "high_price": 1204.9,
       "low_price": 1170.8,
+      "rank": 9,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "PETRONET",
+      "series": "EQ",
+      "ltp": 337.5,
+      "pct_change": 1.5,
+      "prev_close": 332.5,
+      "volume": "12.28 L",
+      "value": "41.00 Cr",
+      "open_price": 334.55,
+      "high_price": 337.5,
+      "low_price": 331.05,
       "rank": 10,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "CONCOR",
@@ -500,21 +500,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "ENRIN",
-      "series": "EQ",
-      "ltp": 3358,
-      "pct_change": -3,
-      "prev_close": 3461.7,
-      "volume": "3.17 L",
-      "value": "106.68 Cr",
-      "open_price": 3451.3,
-      "high_price": 3451.3,
-      "low_price": 3321.2,
-      "rank": 14,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
-    },
-    {
       "symbol": "SUZLON",
       "series": "EQ",
       "ltp": 31.02,
@@ -525,6 +510,21 @@
       "open_price": 31.98,
       "high_price": 31.99,
       "low_price": 30.53,
+      "rank": 14,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "ENRIN",
+      "series": "EQ",
+      "ltp": 3358,
+      "pct_change": -3,
+      "prev_close": 3461.7,
+      "volume": "3.17 L",
+      "value": "106.68 Cr",
+      "open_price": 3451.3,
+      "high_price": 3451.3,
+      "low_price": 3321.2,
       "rank": 15,
       "rank_change_str": "\u25bc -1",
       "rank_change": -1

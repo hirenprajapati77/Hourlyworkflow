@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-23 1849 IST
+# NSE F&O Gainers/Losers - 2026-12-23 2031 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -36,7 +36,7 @@
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
 - Other/Unmapped: MAHABANK, FORTIS, INOXWIND, COROMANDEL
-- FMCG: VMM, TATACONSUM
+- FMCG: VMM, TATACONSUM, DABUR
 - Realty: PHOENIXLTD, OBEROIRLTY
 - Auto Ancillary: BOSCHLTD
 - NBFC/Finance: MANAPPURAM
@@ -44,12 +44,11 @@
 - Pharma: CIPLA
 - Tech/Internet: ETERNAL
 - Fintech/Tech: PAYTM
-- IT: OFSS
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: BLUESTARCO, LICI, PATANJALI
+- Consumer Durables: CROMPTON, DIXON, VOLTAS
+- Other/Unmapped: BLUESTARCO, LICI
 - IT: TECHM, PERSISTENT
-- Consumer Durables: CROMPTON, DIXON
 - Capital Goods: KEI, POLYCAB
 - Adani Group: ADANIENSOL
 - Healthcare: MAXHEALTH
@@ -59,12 +58,12 @@
 - Chemicals: SRF
 
 ## 🟢 Strongest Bullish Theme
-**FMCG** leads gainers with 2 names in the top 15: VMM, TATACONSUM
+**FMCG** leads gainers with 3 names in the top 15: VMM, TATACONSUM, DABUR
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 2 names in the top 15: TECHM, PERSISTENT
+**Consumer Durables** leads losers with 3 names in the top 15: CROMPTON, DIXON, VOLTAS
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in BOSCHLTD, MANAPPURAM, MAHABANK; FMCG sector rotation on the buy side; pressure building in IT.
+Session theme: sustained strength in BOSCHLTD, MANAPPURAM, MAHABANK; FMCG sector rotation on the buy side; pressure building in Consumer Durables.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

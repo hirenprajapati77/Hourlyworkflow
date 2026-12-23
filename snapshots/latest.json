@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-23T18:49:30.406190+05:30",
-  "label": "2026-12-23_1849",
+  "captured_at_ist": "2026-12-23T20:31:20.077514+05:30",
+  "label": "2026-12-23_2031",
   "gainers": [
     {
       "symbol": "BOSCHLTD",
@@ -213,21 +213,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "OFSS",
-      "series": "EQ",
-      "ltp": 9706.5,
-      "pct_change": 2.18,
-      "prev_close": 9499,
-      "volume": "1.30 L",
-      "value": "125.93 Cr",
-      "open_price": 9440,
-      "high_price": 9762,
-      "low_price": 9439.5,
-      "rank": 15,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "DABUR",
       "series": "EQ",
       "ltp": 386,
@@ -238,9 +223,24 @@
       "open_price": 379,
       "high_price": 386,
       "low_price": 372.4,
+      "rank": 15,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "OFSS",
+      "series": "EQ",
+      "ltp": 9706.5,
+      "pct_change": 2.18,
+      "prev_close": 9499,
+      "volume": "1.30 L",
+      "value": "125.93 Cr",
+      "open_price": 9440,
+      "high_price": 9762,
+      "low_price": 9439.5,
       "rank": 16,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "CUB",
@@ -515,21 +515,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "PATANJALI",
-      "series": "EQ",
-      "ltp": 296.6,
-      "pct_change": -1.4,
-      "prev_close": 300.8,
-      "volume": "86.58 L",
-      "value": "259.40 Cr",
-      "open_price": 300.2,
-      "high_price": 303.5,
-      "low_price": 295.9,
-      "rank": 15,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "VOLTAS",
       "series": "EQ",
       "ltp": 1177.3,
@@ -540,9 +525,24 @@
       "open_price": 1192.1,
       "high_price": 1195.5,
       "low_price": 1164.1,
+      "rank": 15,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "PATANJALI",
+      "series": "EQ",
+      "ltp": 296.6,
+      "pct_change": -1.4,
+      "prev_close": 300.8,
+      "volume": "86.58 L",
+      "value": "259.40 Cr",
+      "open_price": 300.2,
+      "high_price": 303.5,
+      "low_price": 295.9,
       "rank": 16,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "POLICYBZR",

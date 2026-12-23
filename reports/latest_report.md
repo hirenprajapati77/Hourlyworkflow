@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-23 1648 IST
+# NSE F&O Gainers/Losers - 2026-12-23 1713 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 FORTIS (+2.84%)
 - #10 PAYTM (+2.73%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** BOSCHLTD, MANAPPURAM, MAHABANK, VMM, KAYNES
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 COALINDIA (-1.53%)
 - #10 PERSISTENT (-1.50%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** BLUESTARCO, TECHM, ADANIENSOL, CROMPTON, MAXHEALTH
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -65,6 +65,6 @@
 **IT** leads losers with 2 names in the top 15: TECHM, PERSISTENT
 
 ## 📊 Final Market Conclusion
-Session theme: FMCG sector rotation on the buy side; pressure building in IT.
+Session theme: sustained strength in BOSCHLTD, MANAPPURAM, MAHABANK; FMCG sector rotation on the buy side; pressure building in IT.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

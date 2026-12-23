@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-23T21:49:11.583642+05:30",
-  "label": "2026-12-23_2149",
+  "captured_at_ist": "2026-12-23T22:17:25.658022+05:30",
+  "label": "2026-12-23_2217",
   "gainers": [
     {
       "symbol": "BOSCHLTD",
@@ -224,8 +224,8 @@
       "high_price": 9762,
       "low_price": 9439.5,
       "rank": 15,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "DABUR",
@@ -239,8 +239,8 @@
       "high_price": 386,
       "low_price": 372.4,
       "rank": 16,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "CUB",
@@ -526,8 +526,8 @@
       "high_price": 303.5,
       "low_price": 295.9,
       "rank": 15,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "VOLTAS",
@@ -541,8 +541,8 @@
       "high_price": 1195.5,
       "low_price": 1164.1,
       "rank": 16,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "POLICYBZR",

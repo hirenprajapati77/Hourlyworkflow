@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-23 2217 IST
+# NSE F&O Gainers/Losers - 2026-12-23 2229 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -36,7 +36,7 @@
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
 - Other/Unmapped: MAHABANK, FORTIS, INOXWIND, COROMANDEL
-- FMCG: VMM, TATACONSUM
+- FMCG: VMM, TATACONSUM, DABUR
 - Realty: PHOENIXLTD, OBEROIRLTY
 - Auto Ancillary: BOSCHLTD
 - NBFC/Finance: MANAPPURAM
@@ -44,7 +44,6 @@
 - Pharma: CIPLA
 - Tech/Internet: ETERNAL
 - Fintech/Tech: PAYTM
-- IT: OFSS
 
 **Loser-side sector concentration (top 15):**
 - Other/Unmapped: BLUESTARCO, LICI, PATANJALI
@@ -59,7 +58,7 @@
 - Chemicals: SRF
 
 ## 🟢 Strongest Bullish Theme
-**FMCG** leads gainers with 2 names in the top 15: VMM, TATACONSUM
+**FMCG** leads gainers with 3 names in the top 15: VMM, TATACONSUM, DABUR
 
 ## 🔴 Weakest Bearish Theme
 **IT** leads losers with 2 names in the top 15: TECHM, PERSISTENT

@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-24T21:39:30.615357+05:30",
-  "label": "2026-12-24_2139",
+  "captured_at_ist": "2026-12-24T22:12:19.873898+05:30",
+  "label": "2026-12-24_2212",
   "gainers": [
     {
       "symbol": "YESBANK",
@@ -571,8 +571,8 @@
       "high_price": 187.3,
       "low_price": 181.26,
       "rank": 18,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "GODREJCP",
@@ -586,8 +586,8 @@
       "high_price": 874.1,
       "low_price": 845.1,
       "rank": 19,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "BHARTIARTL",

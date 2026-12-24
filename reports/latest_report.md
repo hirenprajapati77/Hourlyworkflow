@@ -1,69 +1,64 @@
-# NSE F&O Gainers/Losers - 2026-12-23 2229 IST
+# NSE F&O Gainers/Losers - 2026-12-24 1647 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 BOSCHLTD (+19.56%)
-- #2 MANAPPURAM (+7.80%)
-- #3 MAHABANK (+6.55%)
-- #4 VMM (+4.30%)
-- #5 KAYNES (+4.10%)
-- #6 CIPLA (+3.38%)
-- #7 PHOENIXLTD (+3.28%)
-- #8 ETERNAL (+3.15%)
-- #9 FORTIS (+2.84%)
-- #10 PAYTM (+2.73%)
+- #1 YESBANK (+6.61%)
+- #2 LICHSGFIN (+5.83%)
+- #3 UJJIVANSFB (+4.21%)
+- #4 INOXWIND (+3.87%)
+- #5 LTF (+2.36%)
+- #6 ADANIENSOL (+2.24%)
+- #7 INDUSINDBK (+2.20%)
+- #8 NAVINFLUOR (+1.93%)
+- #9 ADANIGREEN (+1.68%)
+- #10 POLICYBZR (+1.62%)
 
-**Consistent top-5 leaders across all snapshots:** BOSCHLTD, MANAPPURAM, MAHABANK, VMM, KAYNES
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 BLUESTARCO (-3.58%)
-- #2 TECHM (-2.80%)
-- #3 ADANIENSOL (-2.77%)
-- #4 CROMPTON (-2.39%)
-- #5 MAXHEALTH (-1.86%)
-- #6 KEI (-1.71%)
-- #7 POLYCAB (-1.59%)
-- #8 LTF (-1.54%)
-- #9 COALINDIA (-1.53%)
-- #10 PERSISTENT (-1.50%)
+- #1 BOSCHLTD (-11.31%)
+- #2 LODHA (-4.89%)
+- #3 COFORGE (-4.72%)
+- #4 SAGILITY (-4.66%)
+- #5 VOLTAS (-4.40%)
+- #6 UNITDSPR (-3.95%)
+- #7 PAYTM (-3.91%)
+- #8 MPHASIS (-3.84%)
+- #9 OFSS (-3.67%)
+- #10 TECHM (-3.61%)
 
-**Consistent bottom-5 laggards across all snapshots:** BLUESTARCO, TECHM, ADANIENSOL, CROMPTON, MAXHEALTH
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: MAHABANK, FORTIS, INOXWIND, COROMANDEL
-- FMCG: VMM, TATACONSUM, DABUR
-- Realty: PHOENIXLTD, OBEROIRLTY
-- Auto Ancillary: BOSCHLTD
-- NBFC/Finance: MANAPPURAM
-- Capital Goods: KAYNES
-- Pharma: CIPLA
-- Tech/Internet: ETERNAL
-- Fintech/Tech: PAYTM
+- Other/Unmapped: YESBANK, UJJIVANSFB, INOXWIND, NAVINFLUOR, LAURUSLABS
+- NBFC/Finance: LICHSGFIN, LTF, MANAPPURAM
+- Adani Group: ADANIENSOL, ADANIGREEN, ADANIENT
+- Banking: INDUSINDBK, RBLBANK
+- Fintech/Insurance: POLICYBZR
+- Power: ADANIPOWER
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: BLUESTARCO, LICI, PATANJALI
-- IT: TECHM, PERSISTENT
-- Consumer Durables: CROMPTON, DIXON
-- Capital Goods: KEI, POLYCAB
-- Adani Group: ADANIENSOL
-- Healthcare: MAXHEALTH
-- NBFC/Finance: LTF
-- Mining: COALINDIA
-- Metal: NATIONALUM
-- Chemicals: SRF
+- IT: COFORGE, MPHASIS, OFSS, TECHM, PERSISTENT
+- Other/Unmapped: SAGILITY, UNITDSPR
+- Fintech/Tech: PAYTM, KFINTECH
+- FMCG: VMM, HINDUNILVR
+- Auto Ancillary: BOSCHLTD
+- Realty: LODHA
+- Consumer Durables: VOLTAS
+- Building Materials: ASTRAL
 
 ## 🟢 Strongest Bullish Theme
-**FMCG** leads gainers with 3 names in the top 15: VMM, TATACONSUM, DABUR
+**NBFC/Finance** leads gainers with 3 names in the top 15: LICHSGFIN, LTF, MANAPPURAM
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 2 names in the top 15: TECHM, PERSISTENT
+**IT** leads losers with 5 names in the top 15: COFORGE, MPHASIS, OFSS, TECHM, PERSISTENT
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in BOSCHLTD, MANAPPURAM, MAHABANK; FMCG sector rotation on the buy side; pressure building in IT.
+Session theme: NBFC/Finance sector rotation on the buy side; pressure building in IT.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

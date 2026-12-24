@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-24T20:28:53.273882+05:30",
-  "label": "2026-12-24_2028",
+  "captured_at_ist": "2026-12-24T21:39:30.615357+05:30",
+  "label": "2026-12-24_2139",
   "gainers": [
     {
       "symbol": "YESBANK",
@@ -560,21 +560,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "GODREJCP",
-      "series": "EQ",
-      "ltp": 847,
-      "pct_change": -2.64,
-      "prev_close": 870,
-      "volume": "7.47 L",
-      "value": "63.72 Cr",
-      "open_price": 870,
-      "high_price": 874.1,
-      "low_price": 845.1,
-      "rank": 18,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "WIPRO",
       "series": "EQ",
       "ltp": 182.13,
@@ -585,9 +570,24 @@
       "open_price": 186.8,
       "high_price": 187.3,
       "low_price": 181.26,
+      "rank": 18,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "GODREJCP",
+      "series": "EQ",
+      "ltp": 847,
+      "pct_change": -2.64,
+      "prev_close": 870,
+      "volume": "7.47 L",
+      "value": "63.72 Cr",
+      "open_price": 870,
+      "high_price": 874.1,
+      "low_price": 845.1,
       "rank": 19,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "BHARTIARTL",

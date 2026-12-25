@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-25 1655 IST
+# NSE F&O Gainers/Losers - 2026-12-25 1712 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 ADANIGREEN (+1.68%)
 - #10 POLICYBZR (+1.62%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** YESBANK, LICHSGFIN, UJJIVANSFB, INOXWIND, LTF
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 OFSS (-3.67%)
 - #10 TECHM (-3.61%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** BOSCHLTD, LODHA, COFORGE, SAGILITY, VOLTAS
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -59,6 +59,6 @@
 **IT** leads losers with 5 names in the top 15: COFORGE, MPHASIS, OFSS, TECHM, PERSISTENT
 
 ## 📊 Final Market Conclusion
-Session theme: NBFC/Finance sector rotation on the buy side; pressure building in IT.
+Session theme: sustained strength in YESBANK, LICHSGFIN, UJJIVANSFB; NBFC/Finance sector rotation on the buy side; pressure building in IT.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

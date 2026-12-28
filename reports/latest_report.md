@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-28 1824 IST
+# NSE F&O Gainers/Losers - 2026-12-28 1902 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 BIOCON (+2.65%)
 - #10 PNBHOUSING (+2.47%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** YESBANK, UNOMINDA, SUZLON, PHOENIXLTD, VMM
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 BANKINDIA (-1.84%)
 - #10 NBCC (-1.72%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** BOSCHLTD, SYRMA, NAUKRI, MCX, LAURUSLABS
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -62,6 +62,6 @@
 **NBFC/Finance** leads losers with 3 names in the top 15: LICHSGFIN, MANAPPURAM, SBICARD
 
 ## 📊 Final Market Conclusion
-Session theme: Auto Ancillary sector rotation on the buy side; pressure building in NBFC/Finance.
+Session theme: sustained strength in YESBANK, UNOMINDA, SUZLON; Auto Ancillary sector rotation on the buy side; pressure building in NBFC/Finance.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

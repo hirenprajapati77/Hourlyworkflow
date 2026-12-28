@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-28 2121 IST
+# NSE F&O Gainers/Losers - 2026-12-28 2329 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**

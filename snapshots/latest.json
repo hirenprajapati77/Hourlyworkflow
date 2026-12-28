@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-28T21:21:42.508228+05:30",
-  "label": "2026-12-28_2121",
+  "captured_at_ist": "2026-12-28T23:29:52.729577+05:30",
+  "label": "2026-12-28_2329",
   "gainers": [
     {
       "symbol": "YESBANK",
@@ -571,8 +571,8 @@
       "high_price": 550.8,
       "low_price": 532.1,
       "rank": 18,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "ADANIPOWER",
@@ -586,8 +586,8 @@
       "high_price": 191.31,
       "low_price": 187.38,
       "rank": 19,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "BDL",

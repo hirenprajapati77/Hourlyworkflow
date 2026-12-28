@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-28T19:02:55.166398+05:30",
-  "label": "2026-12-28_1902",
+  "captured_at_ist": "2026-12-28T19:28:36.823750+05:30",
+  "label": "2026-12-28_1928",
   "gainers": [
     {
       "symbol": "YESBANK",
@@ -560,21 +560,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "KPITTECH",
-      "series": "EQ",
-      "ltp": 539.9,
-      "pct_change": -1.48,
-      "prev_close": 548,
-      "volume": "12.85 L",
-      "value": "69.37 Cr",
-      "open_price": 545.95,
-      "high_price": 550.8,
-      "low_price": 532.1,
-      "rank": 18,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "ADANIPOWER",
       "series": "EQ",
       "ltp": 188.17,
@@ -585,9 +570,24 @@
       "open_price": 190.6,
       "high_price": 191.31,
       "low_price": 187.38,
+      "rank": 18,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "KPITTECH",
+      "series": "EQ",
+      "ltp": 539.9,
+      "pct_change": -1.48,
+      "prev_close": 548,
+      "volume": "12.85 L",
+      "value": "69.37 Cr",
+      "open_price": 545.95,
+      "high_price": 550.8,
+      "low_price": 532.1,
       "rank": 19,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "BDL",

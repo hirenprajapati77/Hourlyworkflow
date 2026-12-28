@@ -1,64 +1,67 @@
-# NSE F&O Gainers/Losers - 2026-12-25 2231 IST
+# NSE F&O Gainers/Losers - 2026-12-28 1824 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 YESBANK (+6.61%)
-- #2 LICHSGFIN (+5.83%)
-- #3 UJJIVANSFB (+4.21%)
-- #4 INOXWIND (+3.87%)
-- #5 LTF (+2.36%)
-- #6 ADANIENSOL (+2.24%)
-- #7 INDUSINDBK (+2.20%)
-- #8 NAVINFLUOR (+1.93%)
-- #9 ADANIGREEN (+1.68%)
-- #10 POLICYBZR (+1.62%)
+- #1 YESBANK (+7.67%)
+- #2 UNOMINDA (+4.12%)
+- #3 SUZLON (+3.87%)
+- #4 PHOENIXLTD (+3.84%)
+- #5 VMM (+3.43%)
+- #6 SONACOMS (+3.19%)
+- #7 CUMMINSIND (+3.02%)
+- #8 360ONE (+2.94%)
+- #9 BIOCON (+2.65%)
+- #10 PNBHOUSING (+2.47%)
 
-**Consistent top-5 leaders across all snapshots:** YESBANK, LICHSGFIN, UJJIVANSFB, INOXWIND, LTF
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 BOSCHLTD (-11.31%)
-- #2 LODHA (-4.89%)
-- #3 COFORGE (-4.72%)
-- #4 SAGILITY (-4.66%)
-- #5 VOLTAS (-4.40%)
-- #6 UNITDSPR (-3.95%)
-- #7 PAYTM (-3.91%)
-- #8 MPHASIS (-3.84%)
-- #9 OFSS (-3.67%)
-- #10 TECHM (-3.61%)
+- #1 BOSCHLTD (-4.66%)
+- #2 SYRMA (-3.51%)
+- #3 NAUKRI (-3.24%)
+- #4 MCX (-2.85%)
+- #5 LAURUSLABS (-2.61%)
+- #6 SAIL (-2.25%)
+- #7 CDSL (-2.21%)
+- #8 OFSS (-2.16%)
+- #9 BANKINDIA (-1.84%)
+- #10 NBCC (-1.72%)
 
-**Consistent bottom-5 laggards across all snapshots:** BOSCHLTD, LODHA, COFORGE, SAGILITY, VOLTAS
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: YESBANK, UJJIVANSFB, INOXWIND, NAVINFLUOR, LAURUSLABS
-- NBFC/Finance: LICHSGFIN, LTF, MANAPPURAM
-- Adani Group: ADANIENSOL, ADANIGREEN, ADANIENT
-- Banking: INDUSINDBK, RBLBANK
-- Fintech/Insurance: POLICYBZR
-- Power: ADANIPOWER
+- Other/Unmapped: YESBANK, SUZLON, INDHOTEL
+- Auto Ancillary: UNOMINDA, SONACOMS
+- NBFC/Finance: 360ONE, PNBHOUSING
+- Pharma: BIOCON, DRREDDY
+- Realty: PHOENIXLTD
+- FMCG: VMM
+- Capital Goods: CUMMINSIND
+- Tech/Internet: SWIGGY
+- Healthcare: MAXHEALTH
+- Adani Group: ADANIPORTS
 
 **Loser-side sector concentration (top 15):**
-- IT: COFORGE, MPHASIS, OFSS, TECHM, PERSISTENT
-- Other/Unmapped: SAGILITY, UNITDSPR
-- Fintech/Tech: PAYTM, KFINTECH
-- FMCG: VMM, HINDUNILVR
+- Other/Unmapped: SYRMA, LAURUSLABS, CDSL, BANKINDIA, NBCC, SAGILITY, CAMS
+- NBFC/Finance: LICHSGFIN, MANAPPURAM, SBICARD
 - Auto Ancillary: BOSCHLTD
-- Realty: LODHA
-- Consumer Durables: VOLTAS
-- Building Materials: ASTRAL
+- Tech/Internet: NAUKRI
+- Exchanges/Finance: MCX
+- Metal: SAIL
+- IT: OFSS
 
 ## 🟢 Strongest Bullish Theme
-**NBFC/Finance** leads gainers with 3 names in the top 15: LICHSGFIN, LTF, MANAPPURAM
+**Auto Ancillary** leads gainers with 2 names in the top 15: UNOMINDA, SONACOMS
 
 ## 🔴 Weakest Bearish Theme
-**IT** leads losers with 5 names in the top 15: COFORGE, MPHASIS, OFSS, TECHM, PERSISTENT
+**NBFC/Finance** leads losers with 3 names in the top 15: LICHSGFIN, MANAPPURAM, SBICARD
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in YESBANK, LICHSGFIN, UJJIVANSFB; NBFC/Finance sector rotation on the buy side; pressure building in IT.
+Session theme: Auto Ancillary sector rotation on the buy side; pressure building in NBFC/Finance.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

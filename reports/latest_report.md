@@ -1,12 +1,12 @@
-# NSE F&O Gainers/Losers - 2026-12-29 2228 IST
+# NSE F&O Gainers/Losers - 2026-12-29 2257 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
 - #1 HBLENGINE (+3.71%)
 - #2 GROWW (+2.62%)
 - #3 ICICIGI (+2.35%)
-- #4 KEI (+2.31%)
-- #5 DIVISLAB (+2.31%)
+- #4 DIVISLAB (+2.31%)
+- #5 KEI (+2.31%)
 - #6 MOTILALOFS (+2.28%)
 - #7 ANGELONE (+2.11%)
 - #8 POLICYBZR (+2.09%)
@@ -34,8 +34,8 @@
 - Other/Unmapped: HBLENGINE, GROWW, KALYANKJIL, CUPID
 - NBFC/Finance: MOTILALOFS, ANGELONE, 360ONE
 - Insurance: ICICIGI
-- Capital Goods: KEI
 - Pharma: DIVISLAB
+- Capital Goods: KEI
 - Fintech/Insurance: POLICYBZR
 - Consumer Durables: CROMPTON
 - Fintech/Tech: KFINTECH

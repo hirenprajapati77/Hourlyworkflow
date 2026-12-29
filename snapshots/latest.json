@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-29T22:28:12.666566+05:30",
-  "label": "2026-12-29_2228",
+  "captured_at_ist": "2026-12-29T22:57:50.825550+05:30",
+  "label": "2026-12-29_2257",
   "gainers": [
     {
       "symbol": "HBLENGINE",
@@ -48,21 +48,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "KEI",
-      "series": "EQ",
-      "ltp": 3550,
-      "pct_change": 2.31,
-      "prev_close": 3470,
-      "volume": "3.12 L",
-      "value": "109.03 Cr",
-      "open_price": 3470,
-      "high_price": 3550,
-      "low_price": 3430,
-      "rank": 4,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "DIVISLAB",
       "series": "EQ",
       "ltp": 13253,
@@ -73,9 +58,24 @@
       "open_price": 12900,
       "high_price": 13280,
       "low_price": 12894,
+      "rank": 4,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "KEI",
+      "series": "EQ",
+      "ltp": 3550,
+      "pct_change": 2.31,
+      "prev_close": 3470,
+      "volume": "3.12 L",
+      "value": "109.03 Cr",
+      "open_price": 3470,
+      "high_price": 3550,
+      "low_price": 3430,
       "rank": 5,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "MOTILALOFS",
@@ -183,21 +183,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "CUPID",
-      "series": "EQ",
-      "ltp": 379.8,
-      "pct_change": 1.65,
-      "prev_close": 373.65,
-      "volume": "347.80 L",
-      "value": "1,361.63 Cr",
-      "open_price": 377,
-      "high_price": 404.95,
-      "low_price": 375.6,
-      "rank": 13,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "TRENT",
       "series": "EQ",
       "ltp": 3264,
@@ -208,9 +193,24 @@
       "open_price": 3211,
       "high_price": 3264,
       "low_price": 3201.5,
+      "rank": 13,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "CUPID",
+      "series": "EQ",
+      "ltp": 379.8,
+      "pct_change": 1.65,
+      "prev_close": 373.65,
+      "volume": "347.80 L",
+      "value": "1,361.63 Cr",
+      "open_price": 377,
+      "high_price": 404.95,
+      "low_price": 375.6,
       "rank": 14,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "BRITANNIA",

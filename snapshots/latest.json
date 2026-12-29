@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-29T17:42:09.681740+05:30",
-  "label": "2026-12-29_1742",
+  "captured_at_ist": "2026-12-29T18:24:51.377318+05:30",
+  "label": "2026-12-29_1824",
   "gainers": [
     {
       "symbol": "ICICIGI",
@@ -14,7 +14,7 @@
       "high_price": 1705,
       "low_price": 1660.2,
       "rank": 1,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -29,7 +29,7 @@
       "high_price": 3550,
       "low_price": 3430,
       "rank": 2,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -44,7 +44,7 @@
       "high_price": 13280,
       "low_price": 12894,
       "rank": 3,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -59,7 +59,7 @@
       "high_price": 1327.3,
       "low_price": 1281.8,
       "rank": 4,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -74,7 +74,7 @@
       "high_price": 388.9,
       "low_price": 376.35,
       "rank": 5,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -89,7 +89,7 @@
       "high_price": 1264.9,
       "low_price": 1230,
       "rank": 6,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -104,7 +104,7 @@
       "high_price": 221.2,
       "low_price": 211.95,
       "rank": 7,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -134,7 +134,7 @@
       "high_price": 991.5,
       "low_price": 971.1,
       "rank": 9,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -149,7 +149,7 @@
       "high_price": 727.45,
       "low_price": 707.3,
       "rank": 10,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -164,7 +164,7 @@
       "high_price": 3264,
       "low_price": 3201.5,
       "rank": 11,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -179,7 +179,7 @@
       "high_price": 4716.6,
       "low_price": 4601.4,
       "rank": 12,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -194,7 +194,7 @@
       "high_price": 2492.7,
       "low_price": 2442.2,
       "rank": 13,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -209,8 +209,8 @@
       "high_price": 1425,
       "low_price": 1384.6,
       "rank": 14,
-      "rank_change_str": "\u25bc -12",
-      "rank_change": -12
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "LTF",
@@ -224,7 +224,7 @@
       "high_price": 270.1,
       "low_price": 265,
       "rank": 15,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -239,7 +239,7 @@
       "high_price": 4357.7,
       "low_price": 4234,
       "rank": 16,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -254,7 +254,7 @@
       "high_price": 2880,
       "low_price": 2745,
       "rank": 17,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -269,7 +269,7 @@
       "high_price": 3338,
       "low_price": 3260,
       "rank": 18,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -284,8 +284,8 @@
       "high_price": 914.25,
       "low_price": 894.5,
       "rank": 19,
-      "rank_change_str": "\u25bc -7",
-      "rank_change": -7
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "COFORGE",
@@ -299,8 +299,8 @@
       "high_price": 2248,
       "low_price": 2201.3,
       "rank": 20,
-      "rank_change_str": "\u25bc -2",
-      "rank_change": -2
+      "rank_change_str": "- 0",
+      "rank_change": 0
     }
   ],
   "losers": [
@@ -316,7 +316,7 @@
       "high_price": 53.93,
       "low_price": 49.5,
       "rank": 1,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -331,7 +331,7 @@
       "high_price": 2725.9,
       "low_price": 2577.3,
       "rank": 2,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -346,8 +346,8 @@
       "high_price": 150.53,
       "low_price": 143.16,
       "rank": 3,
-      "rank_change_str": "\u25b2 +13",
-      "rank_change": 13
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "HAL",
@@ -361,7 +361,7 @@
       "high_price": 5598,
       "low_price": 5384.5,
       "rank": 4,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -376,7 +376,7 @@
       "high_price": 139.7,
       "low_price": 134.25,
       "rank": 5,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -391,7 +391,7 @@
       "high_price": 413,
       "low_price": 397.85,
       "rank": 6,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -406,8 +406,8 @@
       "high_price": 1103.1,
       "low_price": 1070,
       "rank": 7,
-      "rank_change_str": "\u25b2 +13",
-      "rank_change": 13
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "TATACONSUM",
@@ -421,7 +421,7 @@
       "high_price": 1105,
       "low_price": 1063,
       "rank": 8,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -436,7 +436,7 @@
       "high_price": 491.55,
       "low_price": 477.7,
       "rank": 9,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -451,7 +451,7 @@
       "high_price": 124.32,
       "low_price": 120.51,
       "rank": 10,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -466,7 +466,7 @@
       "high_price": 199.24,
       "low_price": 192.83,
       "rank": 11,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -481,7 +481,7 @@
       "high_price": 872,
       "low_price": 839.45,
       "rank": 12,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -496,7 +496,7 @@
       "high_price": 5192,
       "low_price": 5051.2,
       "rank": 13,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -511,8 +511,8 @@
       "high_price": 256.8,
       "low_price": 245.1,
       "rank": 14,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "WAAREEENER",
@@ -526,7 +526,7 @@
       "high_price": 1958.7,
       "low_price": 1905,
       "rank": 15,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -541,7 +541,7 @@
       "high_price": 1776.6,
       "low_price": 1732,
       "rank": 16,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -556,7 +556,7 @@
       "high_price": 1736,
       "low_price": 1695.2,
       "rank": 17,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -571,7 +571,7 @@
       "high_price": 1012.2,
       "low_price": 988,
       "rank": 18,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -586,7 +586,7 @@
       "high_price": 81,
       "low_price": 79.3,
       "rank": 19,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     },
     {
@@ -601,7 +601,7 @@
       "high_price": 341.8,
       "low_price": 334.3,
       "rank": 20,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     }
   ]

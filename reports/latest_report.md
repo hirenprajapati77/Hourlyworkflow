@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-29 1852 IST
+# NSE F&O Gainers/Losers - 2026-12-29 2012 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,8 +13,6 @@
 - #9 CROMPTON (+2.00%)
 - #10 360ONE (+1.97%)
 
-**New entrants this session:** HBLENGINE, GROWW, CUPID
-
 ## 📉 Losers Analysis
 **Current Top 10:**
 - #1 KAYNES (-5.11%)
@@ -28,11 +26,8 @@
 - #9 CANBK (-2.47%)
 - #10 CUB (-2.37%)
 
-**New weak entrants this session:** IDEA
-
 ## 🚀 Direct High Rank Entries
-- HBLENGINE: entered directly at rank #1 (Gainer, +3.71%) - no earlier presence
-- GROWW: entered directly at rank #2 (Gainer, +2.62%) - no earlier presence
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -64,6 +59,6 @@
 **Defense** leads losers with 3 names in the top 15: HAL, BEL, BDL
 
 ## 📊 Final Market Conclusion
-Session theme: fresh momentum bursts in HBLENGINE, GROWW; NBFC/Finance sector rotation on the buy side; pressure building in Defense.
+Session theme: NBFC/Finance sector rotation on the buy side; pressure building in Defense.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

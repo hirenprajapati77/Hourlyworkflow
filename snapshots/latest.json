@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-29T22:57:50.825550+05:30",
-  "label": "2026-12-29_2257",
+  "captured_at_ist": "2026-12-29T23:11:09.211740+05:30",
+  "label": "2026-12-29_2311",
   "gainers": [
     {
       "symbol": "HBLENGINE",
@@ -48,21 +48,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "DIVISLAB",
-      "series": "EQ",
-      "ltp": 13253,
-      "pct_change": 2.31,
-      "prev_close": 12954,
-      "volume": "8.12 L",
-      "value": "1,069.07 Cr",
-      "open_price": 12900,
-      "high_price": 13280,
-      "low_price": 12894,
-      "rank": 4,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
-    },
-    {
       "symbol": "KEI",
       "series": "EQ",
       "ltp": 3550,
@@ -73,6 +58,21 @@
       "open_price": 3470,
       "high_price": 3550,
       "low_price": 3430,
+      "rank": 4,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "DIVISLAB",
+      "series": "EQ",
+      "ltp": 13253,
+      "pct_change": 2.31,
+      "prev_close": 12954,
+      "volume": "8.12 L",
+      "value": "1,069.07 Cr",
+      "open_price": 12900,
+      "high_price": 13280,
+      "low_price": 12894,
       "rank": 5,
       "rank_change_str": "\u25bc -1",
       "rank_change": -1
@@ -183,21 +183,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "TRENT",
-      "series": "EQ",
-      "ltp": 3264,
-      "pct_change": 1.65,
-      "prev_close": 3211,
-      "volume": "8.53 L",
-      "value": "276.98 Cr",
-      "open_price": 3211,
-      "high_price": 3264,
-      "low_price": 3201.5,
-      "rank": 13,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
-    },
-    {
       "symbol": "CUPID",
       "series": "EQ",
       "ltp": 379.8,
@@ -208,6 +193,21 @@
       "open_price": 377,
       "high_price": 404.95,
       "low_price": 375.6,
+      "rank": 13,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "TRENT",
+      "series": "EQ",
+      "ltp": 3264,
+      "pct_change": 1.65,
+      "prev_close": 3211,
+      "volume": "8.53 L",
+      "value": "276.98 Cr",
+      "open_price": 3211,
+      "high_price": 3264,
+      "low_price": 3201.5,
       "rank": 14,
       "rank_change_str": "\u25bc -1",
       "rank_change": -1

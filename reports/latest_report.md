@@ -1,64 +1,63 @@
-# NSE F&O Gainers/Losers - 2026-12-29 2311 IST
+# NSE F&O Gainers/Losers - 2026-12-30 1711 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 HBLENGINE (+3.71%)
-- #2 GROWW (+2.62%)
-- #3 ICICIGI (+2.35%)
-- #4 KEI (+2.31%)
-- #5 DIVISLAB (+2.31%)
-- #6 MOTILALOFS (+2.28%)
-- #7 ANGELONE (+2.11%)
-- #8 POLICYBZR (+2.09%)
-- #9 CROMPTON (+2.00%)
-- #10 360ONE (+1.97%)
+- #1 SYRMA (+5.36%)
+- #2 PAYTM (+4.63%)
+- #3 LENSKART (+4.12%)
+- #4 RADICO (+3.94%)
+- #5 YESBANK (+3.82%)
+- #6 BIOCON (+3.80%)
+- #7 GROWW (+3.49%)
+- #8 WOCKPHARMA (+3.40%)
+- #9 DMART (+3.24%)
+- #10 INDUSINDBK (+3.24%)
+
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 KAYNES (-5.11%)
-- #2 BANDHANBNK (-3.57%)
-- #3 HAL (-3.42%)
-- #4 ASHOKLEY (-3.35%)
-- #5 BEL (-3.33%)
-- #6 BDL (-2.74%)
-- #7 TATACONSUM (-2.58%)
-- #8 UPL (-2.51%)
-- #9 CANBK (-2.47%)
-- #10 CUB (-2.37%)
+- #1 PATANJALI (-23.08%)
+- #2 CUPID (-23.00%)
+- #3 KAYNES (-9.94%)
+- #4 LAURUSLABS (-8.37%)
+- #5 SAIL (-6.71%)
+- #6 LLOYDSME (-6.51%)
+- #7 GVT&D (-6.33%)
+- #8 BSE (-6.30%)
+- #9 BHEL (-6.17%)
+- #10 MANAPPURAM (-6.05%)
+
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: HBLENGINE, GROWW, KALYANKJIL, CUPID
-- NBFC/Finance: MOTILALOFS, ANGELONE, 360ONE
-- Insurance: ICICIGI
-- Capital Goods: KEI
-- Pharma: DIVISLAB
-- Fintech/Insurance: POLICYBZR
-- Consumer Durables: CROMPTON
-- Fintech/Tech: KFINTECH
-- Retail: TRENT
-- FMCG: BRITANNIA
+- Other/Unmapped: SYRMA, LENSKART, YESBANK, GROWW, WOCKPHARMA, HBLENGINE
+- Banking: INDUSINDBK, FEDERALBNK, BANDHANBNK
+- Pharma: BIOCON, GLENMARK
+- Fintech/Tech: PAYTM
+- FMCG: RADICO
+- Retail: DMART
+- Power: TATAPOWER
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: ASHOKLEY, CUB, INDIANB, DATAPATTNS, WAAREEENER
-- Defense: HAL, BEL, BDL
-- Banking: BANDHANBNK, CANBK
-- Capital Goods: KAYNES
-- FMCG: TATACONSUM
-- Chemicals: UPL
-- NBFC/Finance: MANAPPURAM
-- Realty: GODREJPROP
+- Other/Unmapped: PATANJALI, CUPID, LAURUSLABS, LLOYDSME, ACUTAAS
+- Capital Goods: KAYNES, GVT&D, BHEL, POWERINDIA
+- Metal: SAIL, NATIONALUM
+- NBFC/Finance: MANAPPURAM, LTF
+- Exchanges/Finance: BSE
+- Consumer Durables: DIXON
 
 ## 🟢 Strongest Bullish Theme
-**NBFC/Finance** leads gainers with 3 names in the top 15: MOTILALOFS, ANGELONE, 360ONE
+**Banking** leads gainers with 3 names in the top 15: INDUSINDBK, FEDERALBNK, BANDHANBNK
 
 ## 🔴 Weakest Bearish Theme
-**Defense** leads losers with 3 names in the top 15: HAL, BEL, BDL
+**Capital Goods** leads losers with 4 names in the top 15: KAYNES, GVT&D, BHEL, POWERINDIA
 
 ## 📊 Final Market Conclusion
-Session theme: NBFC/Finance sector rotation on the buy side; pressure building in Defense.
+Session theme: Banking sector rotation on the buy side; pressure building in Capital Goods.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

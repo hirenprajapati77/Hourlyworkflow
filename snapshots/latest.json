@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-30T17:11:13.665466+05:30",
-  "label": "2026-12-30_1711",
+  "captured_at_ist": "2026-12-30T17:36:06.715154+05:30",
+  "label": "2026-12-30_1736",
   "gainers": [
     {
       "symbol": "SYRMA",
@@ -273,21 +273,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "WIPRO",
-      "series": "EQ",
-      "ltp": 187.94,
-      "pct_change": 2.6,
-      "prev_close": 183.18,
-      "volume": "65.14 L",
-      "value": "120.77 Cr",
-      "open_price": 183.7,
-      "high_price": 187.94,
-      "low_price": 182.53,
-      "rank": 19,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "NHPC",
       "series": "EQ",
       "ltp": 78.53,
@@ -298,9 +283,24 @@
       "open_price": 76.25,
       "high_price": 78.53,
       "low_price": 75.96,
+      "rank": 19,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "WIPRO",
+      "series": "EQ",
+      "ltp": 187.94,
+      "pct_change": 2.6,
+      "prev_close": 183.18,
+      "volume": "65.14 L",
+      "value": "120.77 Cr",
+      "open_price": 183.7,
+      "high_price": 187.94,
+      "low_price": 182.53,
       "rank": 20,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     }
   ],
   "losers": [

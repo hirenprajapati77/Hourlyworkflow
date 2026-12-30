@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2026-12-30T17:36:06.715154+05:30",
-  "label": "2026-12-30_1736",
+  "captured_at_ist": "2026-12-30T18:07:55.922271+05:30",
+  "label": "2026-12-30_1807",
   "gainers": [
     {
       "symbol": "SYRMA",
@@ -228,21 +228,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "NYKAA",
-      "series": "EQ",
-      "ltp": 383.8,
-      "pct_change": 2.62,
-      "prev_close": 374,
-      "volume": "200.38 L",
-      "value": "766.65 Cr",
-      "open_price": 373.15,
-      "high_price": 385.15,
-      "low_price": 372.2,
-      "rank": 16,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "POWERGRID",
       "series": "EQ",
       "ltp": 273.7,
@@ -253,9 +238,9 @@
       "open_price": 267,
       "high_price": 273.7,
       "low_price": 264.55,
-      "rank": 17,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank": 16,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
     },
     {
       "symbol": "SOLARINDS",
@@ -268,9 +253,24 @@
       "open_price": 19935,
       "high_price": 20400,
       "low_price": 19565,
+      "rank": 17,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "NYKAA",
+      "series": "EQ",
+      "ltp": 383.8,
+      "pct_change": 2.62,
+      "prev_close": 374,
+      "volume": "200.38 L",
+      "value": "766.65 Cr",
+      "open_price": 373.15,
+      "high_price": 385.15,
+      "low_price": 372.2,
       "rank": 18,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -2",
+      "rank_change": -2
     },
     {
       "symbol": "NHPC",
@@ -284,8 +284,8 @@
       "high_price": 78.53,
       "low_price": 75.96,
       "rank": 19,
-      "rank_change_str": "\u25b2 +1",
-      "rank_change": 1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     },
     {
       "symbol": "WIPRO",
@@ -299,8 +299,8 @@
       "high_price": 187.94,
       "low_price": 182.53,
       "rank": 20,
-      "rank_change_str": "\u25bc -1",
-      "rank_change": -1
+      "rank_change_str": "- 0",
+      "rank_change": 0
     }
   ],
   "losers": [
@@ -500,21 +500,6 @@
       "rank_change": 0
     },
     {
-      "symbol": "LTF",
-      "series": "EQ",
-      "ltp": 255.2,
-      "pct_change": -5.52,
-      "prev_close": 270.1,
-      "volume": "147.88 L",
-      "value": "381.83 Cr",
-      "open_price": 270,
-      "high_price": 270.85,
-      "low_price": 253.25,
-      "rank": 14,
-      "rank_change_str": "- 0",
-      "rank_change": 0
-    },
-    {
       "symbol": "POWERINDIA",
       "series": "EQ",
       "ltp": 28910,
@@ -525,9 +510,24 @@
       "open_price": 30740,
       "high_price": 30915,
       "low_price": 28910,
+      "rank": 14,
+      "rank_change_str": "\u25b2 +1",
+      "rank_change": 1
+    },
+    {
+      "symbol": "LTF",
+      "series": "EQ",
+      "ltp": 255.2,
+      "pct_change": -5.52,
+      "prev_close": 270.1,
+      "volume": "147.88 L",
+      "value": "381.83 Cr",
+      "open_price": 270,
+      "high_price": 270.85,
+      "low_price": 253.25,
       "rank": 15,
-      "rank_change_str": "- 0",
-      "rank_change": 0
+      "rank_change_str": "\u25bc -1",
+      "rank_change": -1
     },
     {
       "symbol": "IDEA",

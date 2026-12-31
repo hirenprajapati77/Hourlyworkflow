@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2026-12-31 1733 IST
+# NSE F&O Gainers/Losers - 2026-12-31 1805 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 BAJAJ-AUTO (+4.23%)
 - #10 BHEL (+4.05%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** PATANJALI, POLYCAB, KEI, VEDL, POWERINDIA
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 SUNPHARMA (-3.18%)
 - #10 WOCKPHARMA (-2.99%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** CUPID, YESBANK, NAVINFLUOR, BIOCON, ULTRACEMCO
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -56,6 +56,6 @@
 **Pharma** leads losers with 3 names in the top 15: BIOCON, SUNPHARMA, LUPIN
 
 ## 📊 Final Market Conclusion
-Session theme: Capital Goods sector rotation on the buy side; pressure building in Pharma.
+Session theme: sustained strength in PATANJALI, POLYCAB, KEI; Capital Goods sector rotation on the buy side; pressure building in Pharma.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

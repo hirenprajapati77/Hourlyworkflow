@@ -1,63 +1,61 @@
-# NSE F&O Gainers/Losers - 2026-12-30 2256 IST
+# NSE F&O Gainers/Losers - 2026-12-31 1733 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 SYRMA (+5.36%)
-- #2 PAYTM (+4.63%)
-- #3 LENSKART (+4.12%)
-- #4 RADICO (+3.94%)
-- #5 YESBANK (+3.82%)
-- #6 BIOCON (+3.80%)
-- #7 GROWW (+3.49%)
-- #8 WOCKPHARMA (+3.40%)
-- #9 DMART (+3.24%)
-- #10 INDUSINDBK (+3.24%)
+- #1 PATANJALI (+11.18%)
+- #2 POLYCAB (+8.16%)
+- #3 KEI (+7.63%)
+- #4 VEDL (+5.34%)
+- #5 POWERINDIA (+5.15%)
+- #6 LODHA (+4.91%)
+- #7 BSE (+4.64%)
+- #8 NATIONALUM (+4.48%)
+- #9 BAJAJ-AUTO (+4.23%)
+- #10 BHEL (+4.05%)
 
-**Consistent top-5 leaders across all snapshots:** SYRMA, PAYTM, LENSKART, RADICO, YESBANK
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 PATANJALI (-23.08%)
-- #2 CUPID (-23.00%)
-- #3 KAYNES (-9.94%)
-- #4 LAURUSLABS (-8.37%)
-- #5 SAIL (-6.71%)
-- #6 LLOYDSME (-6.51%)
-- #7 GVT&D (-6.33%)
-- #8 BSE (-6.30%)
-- #9 BHEL (-6.17%)
-- #10 MANAPPURAM (-6.05%)
+- #1 CUPID (-32.15%)
+- #2 YESBANK (-4.54%)
+- #3 NAVINFLUOR (-4.05%)
+- #4 BIOCON (-3.86%)
+- #5 ULTRACEMCO (-3.38%)
+- #6 SYRMA (-3.36%)
+- #7 LENSKART (-3.22%)
+- #8 VOLTAS (-3.19%)
+- #9 SUNPHARMA (-3.18%)
+- #10 WOCKPHARMA (-2.99%)
 
-**Consistent bottom-5 laggards across all snapshots:** PATANJALI, CUPID, KAYNES, LAURUSLABS, SAIL
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Other/Unmapped: SYRMA, LENSKART, YESBANK, GROWW, WOCKPHARMA, HBLENGINE
-- Banking: INDUSINDBK, FEDERALBNK, BANDHANBNK
-- Pharma: BIOCON, GLENMARK
-- Fintech/Tech: PAYTM
-- FMCG: RADICO
-- Retail: DMART
-- Power: TATAPOWER
+- Capital Goods: POLYCAB, KEI, POWERINDIA, BHEL, CGPOWER
+- Metal: VEDL, NATIONALUM, HINDALCO, SAIL
+- Other/Unmapped: PATANJALI, APARINDS
+- Realty: LODHA
+- Exchanges/Finance: BSE
+- Auto: BAJAJ-AUTO
+- NBFC/Finance: ANGELONE
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: PATANJALI, CUPID, LAURUSLABS, LLOYDSME, ACUTAAS
-- Capital Goods: KAYNES, GVT&D, BHEL, POWERINDIA
-- Metal: SAIL, NATIONALUM
-- NBFC/Finance: MANAPPURAM, LTF
-- Exchanges/Finance: BSE
-- Consumer Durables: DIXON
+- Other/Unmapped: CUPID, YESBANK, NAVINFLUOR, SYRMA, LENSKART, WOCKPHARMA, HBLENGINE, KALYANKJIL, WAAREEENER, BLUESTARCO
+- Pharma: BIOCON, SUNPHARMA, LUPIN
+- Cement: ULTRACEMCO
+- Consumer Durables: VOLTAS
 
 ## 🟢 Strongest Bullish Theme
-**Banking** leads gainers with 3 names in the top 15: INDUSINDBK, FEDERALBNK, BANDHANBNK
+**Capital Goods** leads gainers with 5 names in the top 15: POLYCAB, KEI, POWERINDIA, BHEL, CGPOWER
 
 ## 🔴 Weakest Bearish Theme
-**Capital Goods** leads losers with 4 names in the top 15: KAYNES, GVT&D, BHEL, POWERINDIA
+**Pharma** leads losers with 3 names in the top 15: BIOCON, SUNPHARMA, LUPIN
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in SYRMA, PAYTM, LENSKART; Banking sector rotation on the buy side; pressure building in Capital Goods.
+Session theme: Capital Goods sector rotation on the buy side; pressure building in Pharma.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2027-01-01T20:11:44.690948+05:30",
-  "label": "2027-01-01_2011",
+  "captured_at_ist": "2027-01-01T21:27:02.271625+05:30",
+  "label": "2027-01-01_2127",
   "gainers": [
     {
       "symbol": "PATANJALI",
@@ -288,18 +288,18 @@
       "rank_change": 0
     },
     {
-      "symbol": "MARICO",
+      "symbol": "TRENT",
       "series": "EQ",
-      "ltp": 949.5,
+      "ltp": 3423,
       "pct_change": 1.33,
-      "prev_close": 937.05,
-      "volume": "4.65 L",
-      "value": "43.89 Cr",
-      "open_price": 937.05,
-      "high_price": 949.5,
-      "low_price": 934.45,
+      "prev_close": 3378,
+      "volume": "11.72 L",
+      "value": "396.58 Cr",
+      "open_price": 3361,
+      "high_price": 3451.1,
+      "low_price": 3315.1,
       "rank": 20,
-      "rank_change_str": "- 0",
+      "rank_change_str": "NEW",
       "rank_change": 0
     }
   ],

@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2027-01-01 1832 IST
+# NSE F&O Gainers/Losers - 2027-01-01 1857 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**

@@ -1,61 +1,68 @@
-# NSE F&O Gainers/Losers - 2026-12-31 2311 IST
+# NSE F&O Gainers/Losers - 2027-01-01 1756 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
-- #1 PATANJALI (+11.18%)
-- #2 POLYCAB (+8.16%)
-- #3 KEI (+7.63%)
-- #4 VEDL (+5.34%)
-- #5 POWERINDIA (+5.15%)
-- #6 LODHA (+4.91%)
-- #7 BSE (+4.64%)
-- #8 NATIONALUM (+4.48%)
-- #9 BAJAJ-AUTO (+4.23%)
-- #10 BHEL (+4.05%)
+- #1 PATANJALI (+6.69%)
+- #2 CUPID (+6.09%)
+- #3 EICHERMOT (+4.25%)
+- #4 FORCEMOT (+3.31%)
+- #5 CROMPTON (+3.20%)
+- #6 WAAREEENER (+3.01%)
+- #7 MCX (+2.93%)
+- #8 MOTILALOFS (+2.81%)
+- #9 KAYNES (+2.25%)
+- #10 MUTHOOTFIN (+2.21%)
 
-**Consistent top-5 leaders across all snapshots:** PATANJALI, POLYCAB, KEI, VEDL, POWERINDIA
+*Initial session baseline captured.*
 
 ## 📉 Losers Analysis
 **Current Top 10:**
-- #1 CUPID (-32.15%)
-- #2 YESBANK (-4.54%)
-- #3 NAVINFLUOR (-4.05%)
-- #4 BIOCON (-3.86%)
-- #5 ULTRACEMCO (-3.38%)
-- #6 SYRMA (-3.36%)
-- #7 LENSKART (-3.22%)
-- #8 VOLTAS (-3.19%)
-- #9 SUNPHARMA (-3.18%)
-- #10 WOCKPHARMA (-2.99%)
+- #1 DELHIVERY (-7.30%)
+- #2 SWIGGY (-6.87%)
+- #3 BHEL (-2.99%)
+- #4 PETRONET (-2.75%)
+- #5 SBILIFE (-2.74%)
+- #6 LODHA (-2.73%)
+- #7 VBL (-2.65%)
+- #8 LLOYDSME (-2.52%)
+- #9 JUBLFOOD (-2.46%)
+- #10 OIL (-2.41%)
 
-**Consistent bottom-5 laggards across all snapshots:** CUPID, YESBANK, NAVINFLUOR, BIOCON, ULTRACEMCO
+*Initial session baseline captured.*
 
 ## 🚀 Direct High Rank Entries
-- None this session - all current top ranks were already present in earlier snapshots.
+- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
-- Capital Goods: POLYCAB, KEI, POWERINDIA, BHEL, CGPOWER
-- Metal: VEDL, NATIONALUM, HINDALCO, SAIL
-- Other/Unmapped: PATANJALI, APARINDS
-- Realty: LODHA
-- Exchanges/Finance: BSE
-- Auto: BAJAJ-AUTO
-- NBFC/Finance: ANGELONE
+- Other/Unmapped: PATANJALI, CUPID, WAAREEENER, TDPOWERSYS
+- NBFC/Finance: MOTILALOFS, MUTHOOTFIN, MANAPPURAM
+- Auto: EICHERMOT, FORCEMOT
+- Consumer Durables: CROMPTON
+- Exchanges/Finance: MCX
+- Capital Goods: KAYNES
+- FMCG: NESTLEIND
+- Banking: IDFCFIRSTB
+- IT: PERSISTENT
 
 **Loser-side sector concentration (top 15):**
-- Other/Unmapped: CUPID, YESBANK, NAVINFLUOR, SYRMA, LENSKART, WOCKPHARMA, HBLENGINE, KALYANKJIL, WAAREEENER, BLUESTARCO
-- Pharma: BIOCON, SUNPHARMA, LUPIN
-- Cement: ULTRACEMCO
-- Consumer Durables: VOLTAS
+- Energy: PETRONET, OIL, HINDPETRO, BPCL
+- Other/Unmapped: LLOYDSME, JUBLFOOD, SYRMA
+- FMCG: VBL, VMM
+- Logistics: DELHIVERY
+- Tech/Internet: SWIGGY
+- Capital Goods: BHEL
+- Insurance: SBILIFE
+- Realty: LODHA
+- Adani Group: ADANIPORTS
 
 ## 🟢 Strongest Bullish Theme
-**Capital Goods** leads gainers with 5 names in the top 15: POLYCAB, KEI, POWERINDIA, BHEL, CGPOWER
+**NBFC/Finance** leads gainers with 3 names in the top 15: MOTILALOFS, MUTHOOTFIN, MANAPPURAM
 
 ## 🔴 Weakest Bearish Theme
-**Pharma** leads losers with 3 names in the top 15: BIOCON, SUNPHARMA, LUPIN
+**Energy** leads losers with 4 names in the top 15: PETRONET, OIL, HINDPETRO, BPCL
 
 ## 📊 Final Market Conclusion
-Session theme: sustained strength in PATANJALI, POLYCAB, KEI; Capital Goods sector rotation on the buy side; pressure building in Pharma.
+Session theme: NBFC/Finance sector rotation on the buy side; pressure building in Energy.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

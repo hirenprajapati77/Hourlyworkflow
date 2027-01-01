@@ -1,6 +1,6 @@
 {
-  "captured_at_ist": "2027-01-01T22:37:32.704109+05:30",
-  "label": "2027-01-01_2237",
+  "captured_at_ist": "2027-01-01T23:08:34.411821+05:30",
+  "label": "2027-01-01_2308",
   "gainers": [
     {
       "symbol": "PATANJALI",
@@ -299,7 +299,7 @@
       "high_price": 949.5,
       "low_price": 934.45,
       "rank": 20,
-      "rank_change_str": "NEW",
+      "rank_change_str": "- 0",
       "rank_change": 0
     }
   ],

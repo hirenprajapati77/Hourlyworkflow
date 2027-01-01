@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2027-01-01 1756 IST
+# NSE F&O Gainers/Losers - 2027-01-01 1832 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -13,7 +13,7 @@
 - #9 KAYNES (+2.25%)
 - #10 MUTHOOTFIN (+2.21%)
 
-*Initial session baseline captured.*
+**Consistent top-5 leaders across all snapshots:** PATANJALI, CUPID, EICHERMOT, FORCEMOT, CROMPTON
 
 ## 📉 Losers Analysis
 **Current Top 10:**
@@ -28,10 +28,10 @@
 - #9 JUBLFOOD (-2.46%)
 - #10 OIL (-2.41%)
 
-*Initial session baseline captured.*
+**Consistent bottom-5 laggards across all snapshots:** DELHIVERY, SWIGGY, BHEL, PETRONET, SBILIFE
 
 ## 🚀 Direct High Rank Entries
-- Initial session baseline snapshot — rank progression tracking will begin on subsequent runs.
+- None this session - all current top ranks were already present in earlier snapshots.
 
 ## 🔄 Sector Rotation
 **Gainer-side sector concentration (top 15):**
@@ -63,6 +63,6 @@
 **Energy** leads losers with 4 names in the top 15: PETRONET, OIL, HINDPETRO, BPCL
 
 ## 📊 Final Market Conclusion
-Session theme: NBFC/Finance sector rotation on the buy side; pressure building in Energy.
+Session theme: sustained strength in PATANJALI, CUPID, EICHERMOT; NBFC/Finance sector rotation on the buy side; pressure building in Energy.
 
 *Note: This is a mechanical read of rank/price movement across F&O gainers/losers snapshots, not a trade recommendation. Cross-check against your existing CPR/BTST signals before acting.*

@@ -1,4 +1,4 @@
-# NSE F&O Gainers/Losers - 2027-01-01 2127 IST
+# NSE F&O Gainers/Losers - 2027-01-01 2237 IST
 
 ## 📈 Gainers Analysis
 **Current Top 10:**
@@ -12,8 +12,6 @@
 - #8 MOTILALOFS (+2.81%)
 - #9 KAYNES (+2.25%)
 - #10 MUTHOOTFIN (+2.21%)
-
-**New entrants this session:** TRENT
 
 **Consistent top-5 leaders across all snapshots:** PATANJALI, CUPID, EICHERMOT, FORCEMOT, CROMPTON
 
